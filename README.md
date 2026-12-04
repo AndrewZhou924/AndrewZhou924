@@ -30,17 +30,23 @@ https://alphahebe.org/img/brand/green-h-logo.svg
 
 The same questions that motivate the Alpha systems organize my research below: **how to reason, how to evaluate reasoning, and how to apply it**. These themes connect my current agent research with earlier work on trustworthy learning and structured data.
 
-- **Methodology of Trustworthy Machine Reasoning:** How to conduct trustworthy reasoning and solve problems?\
-  Reasoning and learning methods inform **[AlphaApollo](https://github.com/tmlr-group/AlphaApollo)** for task execution and **[AlphaHebe](https://github.com/tmlr-group/AlphaHebe)** for model and harness improvement.\
-  [\[CoDaPO\]](https://arxiv.org/abs/2606.07950) [\[RewardFlow\]](https://arxiv.org/abs/2603.18859) [\[ECON\]](https://arxiv.org/abs/2506.08292) [\[Co-rewarding\]](https://openreview.net/forum?id=fDk95XPsCU) [\[TACA\]](https://arxiv.org/abs/2611.11330) [\[Multi-agent Communication\]](https://arxiv.org/abs/2610.03769) [\[Multi-token Prediction\]](https://arxiv.org/abs/2611.31966) [\[DyPO\]](https://openreview.net/pdf?id=OWDBiMKYdo) [\[Causal Reasoning\]](https://ojs.aaai.org/index.php/AAAI/article/view/33669) [\[RGIB\]](https://arxiv.org/abs/2311.01196) [\[CoPA\]](https://arxiv.org/abs/2410.12474)
+**Methodology of Trustworthy Machine Reasoning:** How to conduct trustworthy reasoning and solve problems?
 
-- **Evaluation of Trustworthy Machine Reasoning:** Where is the boundary of reasoning capabilities, and why?\
-  Benchmarks, robustness studies, and diagnostics motivate **[AlphaDiana](https://github.com/tmlr-group/AlphaDiana)** and provide feedback for improving the loop.\
-  [\[AR-Bench\]](https://arxiv.org/abs/2506.08295) [\[NoRa\]](https://arxiv.org/abs/2410.23856) [\[Landscape of Thoughts\]](https://arxiv.org/abs/2503.22165) [\[DeepInception\]](https://arxiv.org/abs/2311.03191) [\[SATBench\]](https://aclanthology.org/2025.emnlp-main.1716/) [\[VeriBench\]](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) [\[CertJudge\]](https://openreview.net/pdf?id=xmHP3UhGQ8) [\[G-effect\]](https://arxiv.org/abs/2502.19301) [\[NTTA\]](https://arxiv.org/abs/2502.14604) [\[EOE\]](https://arxiv.org/abs/2406.00806) [\[Graph Reconstruction Attacks\]](https://arxiv.org/abs/2306.09104) [\[Fairness Surrogates\]](https://arxiv.org/abs/2310.11211)
+Reasoning and learning methods inform **[AlphaApollo](https://github.com/tmlr-group/AlphaApollo)** for task execution and **[AlphaHebe](https://github.com/tmlr-group/AlphaHebe)** for model and harness improvement.
 
-- **Application of Trustworthy Machine Reasoning:** How to boost scientific discovery and solve real-world problems?\
-  Molecular optimization, symbolic regression, physics, spatial reasoning, and structured-data tasks ground the **Apollo–Diana–Hebe loop** in scientific and practical problems.\
-  [\[RePO\]](https://arxiv.org/abs/2603.05900) [\[Learning to Evolve\]](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC) [\[Deliberate Evolution\]](https://arxiv.org/abs/2606.04360) [\[Neural Atoms\]](https://arxiv.org/abs/2311.01276) [\[Spatial Harness\]](https://spatial-harness.github.io/) [\[Physics Reasoner\]](https://aclanthology.org/2025.coling-main.747/) [\[One-shot Subgraph Reasoning\]](https://arxiv.org/abs/2403.10231) [\[AdaProp\]](https://arxiv.org/abs/2205.15319) [\[KGTuner\]](https://arxiv.org/abs/2205.02460) [\[Federated RL for WiFi\]](https://ieeexplore.ieee.org/document/9348485/)
+[CoDaPO](https://arxiv.org/abs/2606.07950) · [RewardFlow](https://arxiv.org/abs/2603.18859) · [ECON](https://arxiv.org/abs/2506.08292) · [Co-rewarding](https://openreview.net/forum?id=fDk95XPsCU) · [TACA](https://arxiv.org/abs/2611.11330) · [Multi-agent Communication](https://arxiv.org/abs/2610.03769) · [Multi-token Prediction](https://arxiv.org/abs/2611.31966) · [DyPO](https://openreview.net/pdf?id=OWDBiMKYdo) · [Causal Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/33669) · [RGIB](https://arxiv.org/abs/2311.01196) · [CoPA](https://arxiv.org/abs/2410.12474)
+
+**Evaluation of Trustworthy Machine Reasoning:** Where is the boundary of reasoning capabilities, and why?
+
+Benchmarks, robustness studies, and diagnostics motivate **[AlphaDiana](https://github.com/tmlr-group/AlphaDiana)** and provide feedback for improving the loop.
+
+[AR-Bench](https://arxiv.org/abs/2506.08295) · [NoRa](https://arxiv.org/abs/2410.23856) · [Landscape of Thoughts](https://arxiv.org/abs/2503.22165) · [DeepInception](https://arxiv.org/abs/2311.03191) · [SATBench](https://aclanthology.org/2025.emnlp-main.1716/) · [VeriBench](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) · [CertJudge](https://openreview.net/pdf?id=xmHP3UhGQ8) · [G-effect](https://arxiv.org/abs/2502.19301) · [NTTA](https://arxiv.org/abs/2502.14604) · [EOE](https://arxiv.org/abs/2406.00806) · [Graph Reconstruction Attacks](https://arxiv.org/abs/2306.09104) · [Fairness Surrogates](https://arxiv.org/abs/2310.11211)
+
+**Application of Trustworthy Machine Reasoning:** How to boost scientific discovery and solve real-world problems?
+
+Molecular optimization, symbolic regression, physics, spatial reasoning, and structured-data tasks ground the **Apollo–Diana–Hebe loop** in scientific and practical problems.
+
+[RePO](https://arxiv.org/abs/2603.05900) · [Learning to Evolve](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC) · [Deliberate Evolution](https://arxiv.org/abs/2606.04360) · [Neural Atoms](https://arxiv.org/abs/2311.01276) · [Spatial Harness](https://spatial-harness.github.io/) · [Physics Reasoner](https://aclanthology.org/2025.coling-main.747/) · [One-shot Subgraph Reasoning](https://arxiv.org/abs/2403.10231) · [AdaProp](https://arxiv.org/abs/2205.15319) · [KGTuner](https://arxiv.org/abs/2205.02460) · [Federated RL for WiFi](https://ieeexplore.ieee.org/document/9348485/)
 
 See my [website](https://andrewzhou924.github.io/#-core-publications) for publication venues, authors, code, and talks, and [Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) for the full record, including preprints.
 
