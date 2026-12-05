@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-labelledby="title description">
+  <title id="title">Zhanke (Andrew) Zhou</title>
+  <desc id="description">Trustworthy machine reasoning with foundation models for scientific discovery.</desc>
+  <rect x="1" y="1" width="598" height="268" rx="16" fill="#101820" stroke="#2B3C4A"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="30" y="45" font-size="15" letter-spacing="1.8" fill="#B5C3D0">TRUSTWORTHY MACHINE REASONING</text>
+    <text x="28" y="110" font-size="46" font-weight="700" fill="#F2F6FA">Zhanke (Andrew) Zhou</text>
+    <text x="30" y="159" font-size="24" fill="#B5C3D0">Foundation models</text>
+    <text x="30" y="193" font-size="24" fill="#B5C3D0">for scientific discovery</text>
+    <text x="30" y="240" font-size="16" font-weight="700" letter-spacing="0.7" fill="#F07883">METHODOLOGY</text>
+    <text x="235" y="240" font-size="16" font-weight="700" letter-spacing="0.7" fill="#80B9F3">EVALUATION</text>
+    <text x="418" y="240" font-size="16" font-weight="700" letter-spacing="0.7" fill="#6ECEA2">APPLICATION</text>
+  </g>
+</svg>

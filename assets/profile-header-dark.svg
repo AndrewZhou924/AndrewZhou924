@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="title description">
+  <title id="title">Zhanke (Andrew) Zhou</title>
+  <desc id="description">Trustworthy machine reasoning with foundation models for scientific discovery.</desc>
+  <rect x="1" y="1" width="1198" height="258" rx="16" fill="#101820" stroke="#2B3C4A"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="48" font-size="17" letter-spacing="2" fill="#B5C3D0">TRUSTWORTHY MACHINE REASONING</text>
+    <text x="37" y="117" font-size="56" font-weight="700" fill="#F2F6FA">Zhanke (Andrew) Zhou</text>
+    <text x="40" y="164" font-size="25" fill="#B5C3D0">Foundation models for scientific discovery</text>
+    <text x="40" y="219" font-size="16" font-weight="700" letter-spacing="1" fill="#F07883">METHODOLOGY</text>
+    <text x="262" y="219" font-size="16" font-weight="700" letter-spacing="1" fill="#80B9F3">EVALUATION</text>
+    <text x="458" y="219" font-size="16" font-weight="700" letter-spacing="1" fill="#6ECEA2">APPLICATION</text>
+    <path d="M920 70 L1080 130 L920 190 Z" fill="none" stroke="#2B3C4A" stroke-width="2"/>
+    <path d="M945 70 A83 83 0 0 1 1007 218" fill="none" stroke="#2B3C4A" stroke-width="2"/>
+    <circle cx="920" cy="70" r="27" fill="#101820" stroke="#F07883" stroke-width="3"/>
+    <circle cx="920" cy="70" r="7" fill="#F07883"/>
+    <circle cx="1080" cy="130" r="27" fill="#101820" stroke="#80B9F3" stroke-width="3"/>
+    <circle cx="1080" cy="130" r="7" fill="#80B9F3"/>
+    <circle cx="920" cy="190" r="27" fill="#101820" stroke="#6ECEA2" stroke-width="3"/>
+    <circle cx="920" cy="190" r="7" fill="#6ECEA2"/>
+  </g>
+</svg>
