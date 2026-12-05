@@ -15,7 +15,9 @@ I study **trustworthy machine reasoning with foundation models**: how to solve d
 
 I am a Ph.D. student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, advised by [Prof. Bo Han](https://bhanml.github.io/) and working with [Prof. Jiangchao Yao](https://sunarker.github.io/). I lead the group's reasoning team.
 
-[Alpha systems](#alpha-systems) · [Research](#research) · [Background](#background) · [Collaborate](#collaborate)
+Previously, I was a visiting student at Stanford University's [STAIR Lab](https://stair.cs.stanford.edu/team/) (January–July 2025), working with [Prof. Sanmi Koyejo](https://cs.stanford.edu/~sanmi/), and at Tsinghua University's [LARS Group](https://lars-group.github.io/pages/group.html) (January 2021–May 2024), working with [Prof. Quanming Yao](https://lars-group.github.io/) and [Prof. Yongqi Zhang](https://yzhangee.github.io/).
+
+[Alpha systems](#alpha-systems) · [Research](#research) · [Collaborate](#collaborate)
 
 ## Alpha systems
 
@@ -93,10 +95,6 @@ Molecular optimization, symbolic regression, and other scientific tasks give the
 **More in this theme:** [Spatial Harness](https://spatial-harness.github.io/) · [Physics Reasoner](https://aclanthology.org/2025.coling-main.747/) · [One-shot Subgraph Reasoning](https://arxiv.org/abs/2403.10231) · [AdaProp](https://arxiv.org/abs/2205.15319) · [KGTuner](https://arxiv.org/abs/2205.02460) · [Federated RL for WiFi](https://ieeexplore.ieee.org/document/9348485/)
 
 Publication details, authors, code, and talks are on my [website](https://andrewzhou924.github.io/#-core-publications). [Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) includes the full record and preprints.
-
-## Background
-
-I previously visited the [STAIR Lab](https://stair.cs.stanford.edu/team/) at Stanford University (January–July 2025), working with [Prof. Sanmi Koyejo](https://cs.stanford.edu/~sanmi/), and the [LARS Group](https://lars-group.github.io/pages/group.html) at Tsinghua University, working with [Prof. Quanming Yao](https://lars-group.github.io/) and [Prof. Yongqi Zhang](https://yzhangee.github.io/).
 
 ## Collaborate
 
