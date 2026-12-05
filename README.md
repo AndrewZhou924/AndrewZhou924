@@ -2,10 +2,14 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-header-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
-  <img src="./assets/profile-header-light.svg" width="100%" alt="Zhanke (Andrew) Zhou — Trustworthy machine reasoning. Foundation models for scientific discovery.">
+  <img src="./assets/profile-header-light.svg" width="100%" alt="Zhanke (Andrew) Zhou — Trustworthy machine reasoning. Reason. Verify. Improve. Foundation models for scientific discovery.">
 </picture>
 
-**[Website](https://andrewzhou924.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) · [Email](mailto:cszkzhou@comp.hkbu.edu.hk)**
+<p>
+  <a href="https://andrewzhou924.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-website-dark.svg"><img src="./assets/link-website-light.svg" width="108" height="38" alt="Website"></picture></a>
+  <a href="https://scholar.google.com/citations?user=GVXErr0AAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-scholar-dark.svg"><img src="./assets/link-scholar-light.svg" width="148" height="38" alt="Google Scholar"></picture></a>
+  <a href="mailto:cszkzhou@comp.hkbu.edu.hk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img src="./assets/link-email-light.svg" width="88" height="38" alt="Email"></picture></a>
+</p>
 
 I study **trustworthy machine reasoning with foundation models**: how to solve difficult problems, understand where reasoning fails, and use feedback to improve systems for scientific discovery.
 
@@ -15,29 +19,20 @@ I am a Ph.D. student in the [TMLR Group](https://bhanml.github.io/group.html) at
 
 ## Alpha systems
 
-**Solve → Measure → Improve.** My current work brings these three steps together through AlphaApollo, AlphaDiana, and AlphaHebe.
+**Solve → Measure → Improve.** AlphaApollo solves tasks, AlphaDiana evaluates the evidence, and AlphaHebe selects updates for future runs.
 
-### <img src="./assets/alphaapollo-logo.svg" alt="AlphaApollo logo" width="28" height="28"> AlphaApollo · Solve
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-mobile-dark.png">
+  <source media="(max-width: 600px)" srcset="./assets/alpha-systems-loop-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-dark.png">
+  <img src="./assets/alpha-systems-loop.png" width="100%" alt="AlphaApollo produces solutions and traces; AlphaDiana returns scores and diagnostics; AlphaHebe selects model and harness updates for the next run.">
+</picture>
 
-Deep agentic reasoning across mathematics, software, biology, and robotics, combining models, tools, and skills to produce solutions and execution traces.
+- **[AlphaApollo](https://alphaapollo.org/)** — Agentic reasoning across mathematics, software, biology, and robotics. [Code](https://github.com/tmlr-group/AlphaApollo) · [Paper](https://arxiv.org/abs/2510.06261)
+- **[AlphaDiana](https://alphadiana.org/)** — Verifiable evaluation of capability, failures, and cost. [Code](https://github.com/tmlr-group/AlphaDiana) · [Paper](https://arxiv.org/abs/2610.20675)
+- **[AlphaHebe](https://alphahebe.org/)** — Model and harness improvement through budgeted candidate evaluation. [Code](https://github.com/tmlr-group/AlphaHebe)
 
-[Website](https://alphaapollo.org/) · [Code](https://github.com/tmlr-group/AlphaApollo) · [Paper](https://arxiv.org/abs/2510.06261)
-
-### <img src="./assets/alphadiana-logo.svg" alt="AlphaDiana logo" width="28" height="28"> AlphaDiana · Measure
-
-Evaluation on verifiable reasoning tasks: measure quality and cost, compare models and harnesses, and diagnose failures from execution evidence.
-
-[Website](https://alphadiana.org/) · [Code](https://github.com/tmlr-group/AlphaDiana) · [Paper](https://arxiv.org/abs/2610.20675)
-
-### <img src="./assets/alphahebe-logo.svg" alt="AlphaHebe logo" width="28" height="28"> AlphaHebe · Improve
-
-Use task feedback to evaluate candidate changes and select model and harness updates for subsequent runs, within a defined budget.
-
-[Website](https://alphahebe.org/) · [Code](https://github.com/tmlr-group/AlphaHebe)
-
-[![AlphaApollo produces solutions and traces; AlphaDiana returns scores and diagnostics; AlphaHebe selects model and harness updates for the next Apollo run. Methodology, evaluation, and application inform this feedback loop.](./assets/alpha-systems-loop.png)](./assets/alpha-systems-loop.png)
-
-[View the diagram](./assets/alpha-systems-loop.png) · [Editable slide](./assets/alpha-systems-loop.pptx)
+[View the diagram](./assets/alpha-systems-loop.png) · [Editable slides](./assets/alpha-systems-loop.pptx)
 
 ## Research
 
@@ -45,7 +40,12 @@ The Alpha systems connect three questions that run through my research. **Method
 
 ### Methodology of Trustworthy Machine Reasoning
 
-*How to conduct trustworthy reasoning and solve problems?*
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/research-methodology-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/research-methodology-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/research-methodology-dark.svg">
+  <img src="./assets/research-methodology-light.svg" width="100%" alt="How to conduct trustworthy reasoning and solve problems?">
+</picture>
 
 This thread informs **Apollo's task execution** and **Hebe's model and harness improvement**, from reinforcement learning to multi-agent coordination.
 
@@ -58,7 +58,12 @@ This thread informs **Apollo's task execution** and **Hebe's model and harness i
 
 ### Evaluation of Trustworthy Machine Reasoning
 
-*Where is the boundary of reasoning capabilities, and why?*
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/research-evaluation-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/research-evaluation-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/research-evaluation-dark.svg">
+  <img src="./assets/research-evaluation-light.svg" width="100%" alt="Where is the boundary of reasoning capabilities, and why?">
+</picture>
 
 This thread motivates **Diana's evaluation and diagnostics**: understanding capability, robustness, safety, and the evidence needed to trust a result.
 
@@ -71,7 +76,12 @@ This thread motivates **Diana's evaluation and diagnostics**: understanding capa
 
 ### Application of Trustworthy Machine Reasoning
 
-*How to boost scientific discovery and solve real-world problems?*
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/research-application-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/research-application-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/research-application-dark.svg">
+  <img src="./assets/research-application-light.svg" width="100%" alt="How to boost scientific discovery and solve real-world problems?">
+</picture>
 
 Molecular optimization, symbolic regression, and other scientific tasks give the **Apollo–Diana–Hebe loop** concrete problems to solve and outcomes to evaluate.
 

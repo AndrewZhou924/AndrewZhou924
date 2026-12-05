@@ -1,14 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-labelledby="title description">
-  <title id="title">Zhanke (Andrew) Zhou</title>
-  <desc id="description">Trustworthy machine reasoning with foundation models for scientific discovery.</desc>
-  <rect x="1" y="1" width="598" height="268" rx="16" fill="#F4F7FA" stroke="#DCE4EA"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="30" y="45" font-size="15" letter-spacing="1.8" fill="#526273">TRUSTWORTHY MACHINE REASONING</text>
-    <text x="28" y="110" font-size="46" font-weight="700" fill="#172B3D">Zhanke (Andrew) Zhou</text>
-    <text x="30" y="159" font-size="24" fill="#526273">Foundation models</text>
-    <text x="30" y="193" font-size="24" fill="#526273">for scientific discovery</text>
-    <text x="30" y="240" font-size="16" font-weight="700" letter-spacing="0.7" fill="#9D1A29">METHODOLOGY</text>
-    <text x="235" y="240" font-size="16" font-weight="700" letter-spacing="0.7" fill="#15538C">EVALUATION</text>
-    <text x="418" y="240" font-size="16" font-weight="700" letter-spacing="0.7" fill="#07643E">APPLICATION</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="390" viewBox="0 0 600 390" role="img" aria-labelledby="title description">
+<title id="title">Zhanke (Andrew) Zhou</title>
+<desc id="description">Trustworthy machine reasoning. Reason. Verify. Improve. Foundation models for scientific discovery.</desc>
+<defs><linearGradient id="background"><stop stop-color="#F7FAFC"/><stop offset="1" stop-color="#EAF2F8"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="598" height="388" rx="22"/></clipPath></defs>
+<rect x="1" y="1" width="598" height="388" rx="22" fill="url(#background)" stroke="#D3E0E9"/>
+<g clip-path="url(#frame)">
+<circle cx="470" cy="210" r="91" fill="none" stroke="#D3E0E9" stroke-dasharray="2 10"/>
+<circle cx="470" cy="210" r="38" fill="none" stroke="#D3E0E9"/>
+<path d="M470 144 Q470 210 527 243" fill="none" stroke="#A82942" stroke-width="2" opacity=".65"/>
+<path d="M527 243 Q470 210 413 243" fill="none" stroke="#1865A8" stroke-width="2" opacity=".65"/>
+<path d="M413 243 Q470 210 470 144" fill="none" stroke="#097955" stroke-width="2" opacity=".65"/>
+<circle cx="470" cy="144" r="9" fill="#A82942"/>
+<circle cx="470" cy="144" r="15" fill="none" stroke="#A82942" opacity=".3"/>
+<circle cx="527" cy="243" r="9" fill="#1865A8"/>
+<circle cx="527" cy="243" r="15" fill="none" stroke="#1865A8" opacity=".3"/>
+<circle cx="413" cy="243" r="9" fill="#097955"/>
+<circle cx="413" cy="243" r="15" fill="none" stroke="#097955" opacity=".3"/>
+<text x="30" y="42" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#536B7E" letter-spacing="1.3">TRUSTWORTHY MACHINE REASONING</text>
+<text x="28" y="104" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#172B3D" letter-spacing="-1.5">Zhanke (Andrew) Zhou</text>
+<text x="30" y="171" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#172B3D" letter-spacing="-1">Reason. Verify.</text>
+<text x="30" y="218" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#172B3D" letter-spacing="-1">Improve.</text>
+<text x="30" y="278" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#536B7E" >Foundation models</text>
+<text x="30" y="311" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#536B7E" >for scientific discovery</text>
+<rect x="30" y="343" width="3" height="16" rx="1.5" fill="#A82942"/>
+<text x="42" y="357" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#A82942" letter-spacing=".7">METHODOLOGY</text>
+<rect x="229" y="343" width="3" height="16" rx="1.5" fill="#1865A8"/>
+<text x="241" y="357" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1865A8" letter-spacing=".7">EVALUATION</text>
+<rect x="410" y="343" width="3" height="16" rx="1.5" fill="#097955"/>
+<text x="422" y="357" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#097955" letter-spacing=".7">APPLICATION</text>
+</g>
 </svg>
