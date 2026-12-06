@@ -52,7 +52,17 @@ Learning and coordination methods inform **AlphaApollo's reasoning** and **Alpha
 - **[ECON (ICML 2025)](https://arxiv.org/abs/2506.08292)** — Belief-driven multi-agent reasoning through Bayesian Nash equilibrium.
 - **[Co-rewarding (ICLR 2026)](https://openreview.net/forum?id=fDk95XPsCU)** — Self-supervised reinforcement learning to improve reasoning.
 
-**More in this topic:** [Multi-agent Communication (NeurIPS 2026)](https://arxiv.org/abs/2610.03769) · [Multi-token Prediction (NeurIPS 2026)](https://arxiv.org/abs/2611.31966) · [DyPO (ICML 2025 Workshop)](https://openreview.net/pdf?id=OWDBiMKYdo) · [Causal Reasoning (AAAI 2025)](https://ojs.aaai.org/index.php/AAAI/article/view/33669) · [RGIB (NeurIPS 2023)](https://arxiv.org/abs/2311.01196) · [CoPA (NeurIPS 2024)](https://arxiv.org/abs/2410.12474)
+<details>
+<summary>More in this topic</summary>
+
+- [Multi-agent Communication (NeurIPS 2026)](https://arxiv.org/abs/2610.03769)
+- [Multi-token Prediction (NeurIPS 2026)](https://arxiv.org/abs/2611.31966)
+- [DyPO (ICML 2025 Workshop)](https://openreview.net/pdf?id=OWDBiMKYdo)
+- [Causal Reasoning (AAAI 2025)](https://ojs.aaai.org/index.php/AAAI/article/view/33669)
+- [RGIB (NeurIPS 2023)](https://arxiv.org/abs/2311.01196)
+- [CoPA (NeurIPS 2024)](https://arxiv.org/abs/2410.12474)
+
+</details>
 
 ### Topic 2 (Evaluation): Where is the boundary of reasoning capabilities, and why?
 
@@ -63,7 +73,19 @@ Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus
 - **[Landscape of Thoughts (ICLR 2026)](https://arxiv.org/abs/2503.22165)** — Visualizing the reasoning processes of language models.
 - **[DeepInception (NeurIPS 2024 SafeGenAI Workshop)](https://arxiv.org/abs/2311.03191)** — Probing language-model safety with jailbreak prompts.
 
-**More in this topic:** [SATBench (EMNLP 2025)](https://aclanthology.org/2025.emnlp-main.1716/) · [VeriBench (ICML 2025 AI for Math Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) · [CertJudge (ICML 2026 AI for Math Workshop)](https://openreview.net/pdf?id=xmHP3UhGQ8) · [G-effect (ICLR 2025)](https://arxiv.org/abs/2502.19301) · [NTTA (ICLR 2025)](https://arxiv.org/abs/2502.14604) · [EOE (ICML 2024)](https://arxiv.org/abs/2406.00806) · [Graph Reconstruction Attacks (ICML 2023)](https://arxiv.org/abs/2306.09104) · [Fairness Surrogates (TMLR 2024)](https://arxiv.org/abs/2310.11211)
+<details>
+<summary>More in this topic</summary>
+
+- [SATBench (EMNLP 2025)](https://aclanthology.org/2025.emnlp-main.1716/)
+- [VeriBench (ICML 2025 AI for Math Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC)
+- [CertJudge (ICML 2026 AI for Math Workshop)](https://openreview.net/pdf?id=xmHP3UhGQ8)
+- [G-effect (ICLR 2025)](https://arxiv.org/abs/2502.19301)
+- [NTTA (ICLR 2025)](https://arxiv.org/abs/2502.14604)
+- [EOE (ICML 2024)](https://arxiv.org/abs/2406.00806)
+- [Graph Reconstruction Attacks (ICML 2023)](https://arxiv.org/abs/2306.09104)
+- [Fairness Surrogates (TMLR 2024)](https://arxiv.org/abs/2310.11211)
+
+</details>
 
 ### Topic 3 (Application): How to boost scientific discovery and solve real-world problems?
 
@@ -75,7 +97,16 @@ Applications in spatial reasoning, molecular optimization, and knowledge graphs 
 - **[Neural Atoms (ICLR 2024)](https://arxiv.org/abs/2311.01276)** — Capturing long-range interactions in molecular graphs.
 - **[AdaProp (KDD 2023)](https://arxiv.org/abs/2205.15319)** — Adaptive graph neural network propagation for efficient knowledge graph reasoning.
 
-**More in this topic:** [Deliberate Evolution (ICML 2026)](https://arxiv.org/abs/2606.04360) · [Physics Reasoner (COLING 2025)](https://aclanthology.org/2025.coling-main.747/) · [One-shot Subgraph Reasoning (ICLR 2024)](https://arxiv.org/abs/2403.10231) · [KGTuner (ACL 2022)](https://arxiv.org/abs/2205.02460) · [Federated RL for WiFi (VTC 2020-Fall)](https://ieeexplore.ieee.org/document/9348485/)
+<details>
+<summary>More in this topic</summary>
+
+- [Deliberate Evolution (ICML 2026)](https://arxiv.org/abs/2606.04360)
+- [Physics Reasoner (COLING 2025)](https://aclanthology.org/2025.coling-main.747/)
+- [One-shot Subgraph Reasoning (ICLR 2024)](https://arxiv.org/abs/2403.10231)
+- [KGTuner (ACL 2022)](https://arxiv.org/abs/2205.02460)
+- [Federated RL for WiFi (VTC 2020-Fall)](https://ieeexplore.ieee.org/document/9348485/)
+
+</details>
 
 ## Collaborate
 
