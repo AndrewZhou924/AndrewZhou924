@@ -1,10 +1,14 @@
-# Hi, I'm Zhanke (Andrew) Zhou
+## Zhanke (Andrew) Zhou
 
-I investigate **trustworthy machine reasoning with foundation models**: how to reason reliably, understand the limits of reasoning, and advance scientific discovery.
+I study **trustworthy machine reasoning with foundation models**, from reliable problem solving&nbsp;to&nbsp;scientific&nbsp;discovery.
 
-I am a Ph.D. student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, where I lead the reasoning team. I am advised by [Prof. Bo Han](https://bhanml.github.io/) and collaborate with [Prof. Jiangchao Yao](https://sunarker.github.io/).
+I am a Ph.D. student in Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/).
 
-I was a visiting student at Stanford University's [STAIR Lab](https://stair.cs.stanford.edu/team/) (January–July 2025), working with [Prof. Sanmi Koyejo](https://cs.stanford.edu/~sanmi/). Before that, I was a visiting student at Tsinghua University's [LARS Group](https://lars-group.github.io/pages/group.html) (January 2021–May 2024), working with [Prof. Quanming Yao](https://lars-group.github.io/) and [Prof. Yongqi Zhang](https://yzhangee.github.io/).
+I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), Jan–Jul&nbsp;2025), working&nbsp;with&nbsp;[Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/).
+
+Previously, I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), Jan&nbsp;2021–May&nbsp;2024), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and&nbsp;[Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
+
+[Website](https://andrewzhou924.github.io/) · [Google&nbsp;Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) · [Email](mailto:andrewzhou924@gmail.com)
 
 <p>
   <picture>
@@ -15,19 +19,16 @@ I was a visiting student at Stanford University's [STAIR Lab](https://stair.cs.s
   </picture>
 </p>
 
-<p>
-  <a href="https://andrewzhou924.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-website-dark.svg"><img src="./assets/link-website-light.svg" width="108" height="38" alt="Website"></picture></a>
-  <a href="https://scholar.google.com/citations?user=GVXErr0AAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-scholar-dark.svg"><img src="./assets/link-scholar-light.svg" width="148" height="38" alt="Google Scholar"></picture></a>
-  <a href="mailto:andrewzhou924@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img src="./assets/link-email-light.svg" width="88" height="38" alt="Email"></picture></a>
-</p>
+## Alpha systems
 
-## Research foundations: Alpha systems
+**Reason → Measure → Improve.** Task execution, evaluation, and improvement form a&nbsp;continuous&nbsp;feedback&nbsp;loop.
 
-**Reason → Measure → Improve.** Three complementary systems connect task execution, evaluation, and improvement through feedback.
-
-- **[AlphaApollo](https://alphaapollo.org/)** — Combines models, tools, and skills for reasoning across mathematics, software, biology, and robotics. [Code](https://github.com/tmlr-group/AlphaApollo) · [Paper](https://arxiv.org/abs/2510.06261)
-- **[AlphaDiana](https://alphadiana.org/)** — Evaluates agent capabilities, failures, and computational cost on verifiable tasks. [Code](https://github.com/tmlr-group/AlphaDiana) · [Paper](https://arxiv.org/abs/2610.20675)
-- **[AlphaHebe](https://alphahebe.org/)** — Uses task feedback to propose, evaluate, and select model and agent harness updates within a defined budget. [Code](https://github.com/tmlr-group/AlphaHebe)
+- **[AlphaApollo](https://alphaapollo.org/)** · [Code](https://github.com/tmlr-group/AlphaApollo) · [Paper](https://arxiv.org/abs/2510.06261)<br>
+  Solves reasoning tasks with models, tools,&nbsp;skills,&nbsp;and&nbsp;memory.
+- **[AlphaDiana](https://alphadiana.org/)** · [Code](https://github.com/tmlr-group/AlphaDiana) · [Paper](https://arxiv.org/abs/2610.20675)<br>
+  Measures agent capabilities, failures, and costs on tasks&nbsp;with&nbsp;verifiable&nbsp;answers.
+- **[AlphaHebe](https://alphahebe.org/)** · [Code](https://github.com/tmlr-group/AlphaHebe)<br>
+  Proposes, tests, and selects model and harness updates within&nbsp;a&nbsp;defined&nbsp;budget.
 
 <p>
   <picture>
@@ -38,76 +39,115 @@ I was a visiting student at Stanford University's [STAIR Lab](https://stair.cs.s
   </picture>
 </p>
 
-## Research topics: Methodology, evaluation, and application
+## Research topics
 
-These three topics connect the Alpha systems with my broader work on trustworthy learning and structured data.
+Three research topics connect the Alpha systems with trustworthy learning&nbsp;and&nbsp;structured&nbsp;data.
 
-### Topic 1 (Methodology): How to conduct trustworthy reasoning and solve problems?
+### Topic 1 (Methodology)
 
-Learning and coordination methods inform **AlphaApollo's reasoning** and **AlphaHebe's model and harness optimization**.
+*How to conduct trustworthy reasoning&nbsp;and&nbsp;solve&nbsp;problems?*
 
-- **[CoDaPO (ICML 2026)](https://arxiv.org/abs/2606.07950)** — Adaptive policy optimization based on confidence and task difficulty.
-- **[RewardFlow (NeurIPS 2026)](https://arxiv.org/abs/2603.18859)** — Action-level reward estimation from state-graph structure.
-- **[TACA (NeurIPS 2026)](https://arxiv.org/abs/2611.11330)** — Transition-aware credit assignment for reliable tool use in agentic reinforcement learning.
-- **[ECON (ICML 2025)](https://arxiv.org/abs/2506.08292)** — Belief-driven multi-agent reasoning through Bayesian Nash equilibrium.
-- **[Co-rewarding (ICLR 2026)](https://openreview.net/forum?id=fDk95XPsCU)** — Self-supervised reinforcement learning to improve reasoning.
+Learning and coordination methods inform **AlphaApollo's reasoning** and **AlphaHebe's model&nbsp;and&nbsp;harness&nbsp;optimization**.
+
+- **[CoDaPO (ICML&nbsp;2026)](https://arxiv.org/abs/2606.07950)**<br>
+  Adapting policy optimization to model confidence&nbsp;and&nbsp;task&nbsp;difficulty.
+- **[RewardFlow (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2603.18859)**<br>
+  Estimating action-level rewards from the structure&nbsp;of&nbsp;state&nbsp;graphs.
+- **[TACA (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2611.11330)**<br>
+  Assigning credit across tool-use transitions for more&nbsp;reliable&nbsp;agent&nbsp;learning.
+- **[ECON (ICML&nbsp;2025)](https://arxiv.org/abs/2506.08292)**<br>
+  Coordinating agent beliefs using the&nbsp;Bayesian&nbsp;Nash&nbsp;equilibrium.
+- **[Co-rewarding (ICLR&nbsp;2026)](https://openreview.net/forum?id=fDk95XPsCU)**<br>
+  Self-supervised reinforcement learning&nbsp;to&nbsp;improve&nbsp;reasoning.
 
 <details>
 <summary>More in this topic</summary>
 
-- [Multi-agent Communication (NeurIPS 2026)](https://arxiv.org/abs/2610.03769) — Explaining when compressed messages help multi-agent decisions and when raw context works better.
-- [Multi-token Prediction (NeurIPS 2026)](https://arxiv.org/abs/2611.31966) — Improving multi-token prediction with complementary supervision from full and masked contexts.
-- [DyPO (ICML 2025 Workshop)](https://openreview.net/pdf?id=OWDBiMKYdo) — Extending policy optimization to multi-turn reasoning with feedback from dynamic environments.
-- [Causal Reasoning (AAAI 2025)](https://ojs.aaai.org/index.php/AAAI/article/view/33669) — Optimizing reasoning prompts by estimating the causal effects of instruction features.
-- [RGIB (NeurIPS 2023)](https://arxiv.org/abs/2311.01196) — Learning robust graph representations when edge noise corrupts both topology and labels.
-- [CoPA (NeurIPS 2024)](https://arxiv.org/abs/2410.12474) — Adapting prototypes and images separately for cross-domain few-shot classification.
+- [Multi-agent Communication (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2610.03769)<br>
+  Explaining when compressed messages help multi-agent decisions and when raw&nbsp;context&nbsp;works&nbsp;better.
+- [Multi-token Prediction (NeurIPS&nbsp;2026)](https://arxiv.org/abs/2611.31966)<br>
+  Improving multi-token prediction with complementary supervision from full&nbsp;and&nbsp;masked&nbsp;contexts.
+- [DyPO (ICML&nbsp;2025 Workshop)](https://openreview.net/pdf?id=OWDBiMKYdo)<br>
+  Optimizing multi-turn reasoning with environment feedback at&nbsp;each&nbsp;interaction&nbsp;step.
+- [Causal Reasoning (AAAI&nbsp;2025)](https://ojs.aaai.org/index.php/AAAI/article/view/33669)<br>
+  Optimizing reasoning prompts by estimating the causal effects&nbsp;of&nbsp;instruction&nbsp;features.
+- [RGIB (NeurIPS&nbsp;2023)](https://arxiv.org/abs/2311.01196)<br>
+  Learning robust graph representations when edge noise corrupts both&nbsp;topology&nbsp;and&nbsp;labels.
+- [CoPA (NeurIPS&nbsp;2024)](https://arxiv.org/abs/2410.12474)<br>
+  Adapting images and prototypes separately to new domains&nbsp;with&nbsp;few&nbsp;labels.
 
 </details>
 
-### Topic 2 (Evaluation): Where is the boundary of reasoning capabilities, and why?
+### Topic 2 (Evaluation)
 
-Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus on reasoning limits, robustness, and safety.
+*Where is the boundary of reasoning&nbsp;capabilities,&nbsp;and&nbsp;why?*
 
-- **[Landscape of Thoughts (ICLR 2026)](https://arxiv.org/abs/2503.22165)** — Visualizing the reasoning processes of language models.
-- **[AR-Bench (ICML 2025)](https://arxiv.org/abs/2506.08295)** — Evaluating active reasoning and question asking under incomplete information.
-- **[NoRa (NeurIPS 2024)](https://arxiv.org/abs/2410.23856)** — Understanding how noisy rationales affect chain-of-thought reasoning.
-- **[DeepInception (NeurIPS 2024 SafeGenAI Workshop)](https://arxiv.org/abs/2311.03191)** — Probing language-model safety with jailbreak prompts.
+Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus on reasoning limits,&nbsp;robustness,&nbsp;and&nbsp;safety.
+
+- **[Landscape of Thoughts (ICLR&nbsp;2026)](https://arxiv.org/abs/2503.22165)**<br>
+  Visualizing the reasoning processes&nbsp;of&nbsp;language&nbsp;models.
+- **[AR-Bench (ICML&nbsp;2025)](https://arxiv.org/abs/2506.08295)**<br>
+  Evaluating reasoning and question asking when key&nbsp;information&nbsp;is&nbsp;missing.
+- **[NoRa (NeurIPS&nbsp;2024)](https://arxiv.org/abs/2410.23856)**<br>
+  Studying how noisy reasoning steps affect a&nbsp;model's&nbsp;final&nbsp;answer.
+- **[DeepInception (NeurIPS&nbsp;2024 SafeGenAI&nbsp;Workshop)](https://arxiv.org/abs/2311.03191)**<br>
+  Probing language-model safety&nbsp;with&nbsp;jailbreak&nbsp;prompts.
 
 <details>
 <summary>More in this topic</summary>
 
-- [SATBench (EMNLP 2025)](https://aclanthology.org/2025.emnlp-main.1716/) — Evaluating logical reasoning with automatically generated SAT puzzles of controllable difficulty.
-- [VeriBench (ICML 2025 AI for Math Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) — Evaluating end-to-end code verification through Lean 4 programs, tests, specifications, and proofs.
-- [CertJudge (ICML 2026 AI for Math Workshop)](https://openreview.net/pdf?id=xmHP3UhGQ8) — Testing LLM judges of Lean 4 artifacts against falsifiable behavioral properties.
-- [G-effect (ICLR 2025)](https://arxiv.org/abs/2502.19301) — Using model gradients to diagnose the effects of LLM unlearning objectives.
-- [NTTA (ICLR 2025)](https://arxiv.org/abs/2502.14604) — Separating noise detection from classification for robust test-time adaptation of vision-language models.
-- [EOE (ICML 2024)](https://arxiv.org/abs/2406.00806) — Using LLM-generated outlier labels for zero-shot out-of-distribution detection.
-- [Graph Reconstruction Attacks (ICML 2023)](https://arxiv.org/abs/2306.09104) — Analyzing graph privacy leakage and developing attacks and defenses through Markov chain approximations.
-- [Fairness Surrogates (TMLR 2024)](https://arxiv.org/abs/2310.11211) — Reducing gaps between fairness definitions and surrogate objectives to improve fairness and stability.
+- [SATBench (EMNLP&nbsp;2025)](https://aclanthology.org/2025.emnlp-main.1716/)<br>
+  Evaluating logical reasoning with automatically generated SAT puzzles&nbsp;of&nbsp;controllable&nbsp;difficulty.
+- [VeriBench (ICML&nbsp;2025 AI&nbsp;for&nbsp;Math&nbsp;Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC)<br>
+  Evaluating end-to-end code verification through Lean 4 programs, tests,&nbsp;specifications,&nbsp;and&nbsp;proofs.
+- [CertJudge (ICML&nbsp;2026 AI&nbsp;for&nbsp;Math&nbsp;Workshop)](https://openreview.net/pdf?id=xmHP3UhGQ8)<br>
+  Testing LLM judges through falsifiable checks on&nbsp;Lean&nbsp;4&nbsp;artifacts.
+- [G-effect (ICLR&nbsp;2025)](https://arxiv.org/abs/2502.19301)<br>
+  Using model gradients to diagnose the effects of&nbsp;LLM&nbsp;unlearning&nbsp;objectives.
+- [NTTA (ICLR&nbsp;2025)](https://arxiv.org/abs/2502.14604)<br>
+  Separating classification and noise detection in vision-language models&nbsp;at&nbsp;test&nbsp;time.
+- [EOE (ICML&nbsp;2024)](https://arxiv.org/abs/2406.00806)<br>
+  Zero-shot outlier detection using class labels&nbsp;generated&nbsp;by&nbsp;LLMs.
+- [Graph Reconstruction Attacks (ICML&nbsp;2023)](https://arxiv.org/abs/2306.09104)<br>
+  Studying graph privacy leakage through Markov chain&nbsp;attacks&nbsp;and&nbsp;defenses.
+- [Fairness Surrogates (TMLR&nbsp;2024)](https://arxiv.org/abs/2310.11211)<br>
+  Reducing gaps between fairness definitions and surrogate objectives to improve&nbsp;fairness&nbsp;and&nbsp;stability.
 
 </details>
 
-### Topic 3 (Application): How to boost scientific discovery and solve real-world problems?
+### Topic 3 (Application)
 
-Applications in spatial reasoning, molecular optimization, and knowledge graphs connect trustworthy reasoning to scientific and practical problems.
+*How to boost scientific discovery and&nbsp;solve&nbsp;real‑world&nbsp;problems?*
 
-- **[Spatial Harness (NeurIPS 2026)](https://spatial-harness.github.io/)** — Grounding spatial reasoning in explicit world states and physics-engine feedback.
-- **[RePO (ICLR 2026)](https://arxiv.org/abs/2603.05900)** — LLM reasoning for molecular optimization with reference-guided policy learning.
-- **[Learning to Evolve (ICML 2026 AI for Math Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC)** — Progress-shaped reinforcement learning for open-ended molecular optimization.
-- **[Neural Atoms (ICLR 2024)](https://arxiv.org/abs/2311.01276)** — Capturing long-range interactions in molecular graphs.
-- **[AdaProp (KDD 2023)](https://arxiv.org/abs/2205.15319)** — Adaptive graph neural network propagation for efficient knowledge graph reasoning.
+Applications in spatial reasoning, molecules, and knowledge graphs connect the loop&nbsp;to&nbsp;scientific&nbsp;discovery.
+
+- **[Spatial Harness (NeurIPS&nbsp;2026)](https://spatial-harness.github.io/)**<br>
+  Grounding spatial reasoning in world states checked by&nbsp;a&nbsp;physics&nbsp;engine.
+- **[RePO (ICLR&nbsp;2026)](https://arxiv.org/abs/2603.05900)**<br>
+  Learning to optimize molecules with LLMs&nbsp;and&nbsp;reference&nbsp;examples.
+- **[Learning to Evolve (ICML&nbsp;2026 AI&nbsp;for&nbsp;Math&nbsp;Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC)**<br>
+  Training molecular refinement with rewards&nbsp;for&nbsp;stepwise&nbsp;progress.
+- **[Neural Atoms (ICLR&nbsp;2024)](https://arxiv.org/abs/2311.01276)**<br>
+  Modeling interactions across distant atoms&nbsp;in&nbsp;molecular&nbsp;graphs.
+- **[AdaProp (KDD&nbsp;2023)](https://arxiv.org/abs/2205.15319)**<br>
+  Adapting graph propagation for scalable reasoning&nbsp;on&nbsp;knowledge&nbsp;graphs.
 
 <details>
 <summary>More in this topic</summary>
 
-- [Deliberate Evolution (ICML 2026)](https://arxiv.org/abs/2606.04360) — Improving symbolic regression through adaptive search, analytical tools, and reflective memory.
-- [Physics Reasoner (COLING 2025)](https://aclanthology.org/2025.coling-main.747/) — Combining formula retrieval with checklists to guide LLM reasoning on physics problems.
-- [One-shot Subgraph Reasoning (ICLR 2024)](https://arxiv.org/abs/2403.10231) — Scaling knowledge graph reasoning by extracting one query-specific subgraph before prediction.
-- [KGTuner (ACL 2022)](https://arxiv.org/abs/2205.02460) — Accelerating hyperparameter search by transferring promising configurations from small subgraphs to full graphs.
-- [Federated RL for WiFi (VTC 2020-Fall)](https://ieeexplore.ieee.org/document/9348485/) — Combining federated learning and reinforcement learning to improve WiFi throughput and user fairness.
+- [Deliberate Evolution (ICML&nbsp;2026)](https://arxiv.org/abs/2606.04360)<br>
+  Improving symbolic regression through adaptive search, analytical tools,&nbsp;and&nbsp;reflective&nbsp;memory.
+- [Physics Reasoner (COLING&nbsp;2025)](https://aclanthology.org/2025.coling-main.747/)<br>
+  Combining formula retrieval with checklists to guide LLM reasoning&nbsp;on&nbsp;physics&nbsp;problems.
+- [One-shot Subgraph Reasoning (ICLR&nbsp;2024)](https://arxiv.org/abs/2403.10231)<br>
+  Scaling knowledge graph reasoning with one relevant&nbsp;subgraph&nbsp;per&nbsp;query.
+- [KGTuner (ACL&nbsp;2022)](https://arxiv.org/abs/2205.02460)<br>
+  Accelerating hyperparameter search by transferring promising configurations from small subgraphs&nbsp;to&nbsp;full&nbsp;graphs.
+- [Federated RL for WiFi (VTC 2020-Fall)](https://ieeexplore.ieee.org/document/9348485/)<br>
+  Combining federated learning and reinforcement learning to improve WiFi throughput&nbsp;and&nbsp;user&nbsp;fairness.
 
 </details>
 
 ## Research collaborations
 
-We welcome collaborations with **visiting Ph.D. students, research assistants, and undergraduate researchers** interested in trustworthy reasoning and scientific discovery. To discuss opportunities, please [email me](mailto:andrewzhou924@gmail.com).
+We welcome collaborations with **visiting Ph.D. students, research assistants, and undergraduate researchers** interested in trustworthy reasoning and scientific discovery. To discuss opportunities,&nbsp;please&nbsp;[email&nbsp;me](mailto:andrewzhou924@gmail.com).
