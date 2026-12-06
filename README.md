@@ -1,12 +1,10 @@
-## Zhanke (Andrew) Zhou
+## Hi! I am Zhanke (Andrew) Zhou
 
 I study **trustworthy machine reasoning with foundation models**, from reliable problem solving&nbsp;to&nbsp;scientific&nbsp;discovery.
 
-I am a Ph.D. student in Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/).
+I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/).
 
-I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), Jan–Jul&nbsp;2025), working&nbsp;with&nbsp;[Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/).
-
-Previously, I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), Jan&nbsp;2021–May&nbsp;2024), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and&nbsp;[Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
+Previously, I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), Jan–Jul&nbsp;2025), working&nbsp;with&nbsp;[Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/). I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), Jan&nbsp;2021–May&nbsp;2024), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and&nbsp;[Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
 
 [Website](https://andrewzhou924.github.io/) · [Google&nbsp;Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) · [Email](mailto:andrewzhou924@gmail.com)
 
@@ -24,12 +22,9 @@ Previously, I was a visiting student at **Tsinghua University** ([LARS Group](ht
 
 **Reason → Measure → Improve.** Task execution, evaluation, and improvement form a&nbsp;continuous&nbsp;feedback&nbsp;loop.
 
-- **[AlphaApollo](https://alphaapollo.org/)** · [Code](https://github.com/tmlr-group/AlphaApollo) · [Paper](https://arxiv.org/abs/2510.06261)<br>
-  Solves reasoning tasks with models, tools,&nbsp;skills,&nbsp;and&nbsp;memory.
-- **[AlphaDiana](https://alphadiana.org/)** · [Code](https://github.com/tmlr-group/AlphaDiana) · [Paper](https://arxiv.org/abs/2610.20675)<br>
-  Measures agent capabilities, failures, and costs on tasks&nbsp;with&nbsp;verifiable&nbsp;answers.
-- **[AlphaHebe](https://alphahebe.org/)** · [Code](https://github.com/tmlr-group/AlphaHebe)<br>
-  Proposes, tests, and selects model and harness updates within&nbsp;a&nbsp;defined&nbsp;budget.
+- **[AlphaApollo](https://alphaapollo.org/)**: Solves reasoning tasks with models, tools,&nbsp;skills,&nbsp;and&nbsp;memory.
+- **[AlphaDiana](https://alphadiana.org/)**: Measures agent capabilities, failures, and costs on tasks&nbsp;with&nbsp;verifiable&nbsp;answers.
+- **[AlphaHebe](https://alphahebe.org/)**: Proposes, tests, and selects model and harness updates within&nbsp;a&nbsp;defined&nbsp;budget.
 
 <p>
   <a href="./assets/alpha-systems-loop.png#gh-light-mode-only"><picture>
