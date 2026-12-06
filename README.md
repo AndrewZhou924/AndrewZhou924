@@ -11,12 +11,13 @@ Previously, I was a visiting student at **Tsinghua University** ([LARS Group](ht
 [Website](https://andrewzhou924.github.io/) · [Google&nbsp;Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) · [Email](mailto:andrewzhou924@gmail.com)
 
 <p>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-header-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
-    <img src="./assets/profile-header-light.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models. AlphaApollo reasons, AlphaDiana measures, and AlphaHebe improves, feeding updates back into the next run.">
-  </picture>
+  <a href="./assets/profile-header-light.svg#gh-light-mode-only"><picture>
+    <source media="(max-width: 1023px)" srcset="./assets/profile-header-mobile-light.svg">
+    <img src="./assets/profile-header-light.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models. Reason with AlphaApollo, measure with AlphaDiana, and improve with AlphaHebe.">
+  </picture></a><a href="./assets/profile-header-dark.svg#gh-dark-mode-only"><picture>
+    <source media="(max-width: 1023px)" srcset="./assets/profile-header-mobile-dark.svg">
+    <img src="./assets/profile-header-dark.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models. Reason with AlphaApollo, measure with AlphaDiana, and improve with AlphaHebe.">
+  </picture></a>
 </p>
 
 ## Alpha systems
@@ -31,12 +32,13 @@ Previously, I was a visiting student at **Tsinghua University** ([LARS Group](ht
   Proposes, tests, and selects model and harness updates within&nbsp;a&nbsp;defined&nbsp;budget.
 
 <p>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-mobile-dark.png">
-    <source media="(max-width: 600px)" srcset="./assets/alpha-systems-loop-mobile-light.png">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-dark.png">
+  <a href="./assets/alpha-systems-loop.png#gh-light-mode-only"><picture>
+    <source media="(max-width: 1023px)" srcset="./assets/alpha-systems-loop-mobile-light.png">
     <img src="./assets/alpha-systems-loop.png" width="100%" alt="AlphaApollo plans, acts, and checks with models, tools, skills, and memory, producing results and execution traces. AlphaDiana measures verifier scores, failure modes, and resource use. AlphaHebe proposes, evaluates, and selects harness or model updates for future runs.">
-  </picture>
+  </picture></a><a href="./assets/alpha-systems-loop-dark.png#gh-dark-mode-only"><picture>
+    <source media="(max-width: 1023px)" srcset="./assets/alpha-systems-loop-mobile-dark.png">
+    <img src="./assets/alpha-systems-loop-dark.png" width="100%" alt="AlphaApollo plans, acts, and checks with models, tools, skills, and memory, producing results and execution traces. AlphaDiana measures verifier scores, failure modes, and resource use. AlphaHebe proposes, evaluates, and selects harness or model updates for future runs.">
+  </picture></a>
 </p>
 
 ## Research topics
