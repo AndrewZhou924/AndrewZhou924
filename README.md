@@ -1,3 +1,11 @@
+# Hi, I'm Zhanke (Andrew) Zhou
+
+I investigate **trustworthy machine reasoning with foundation models**: how to reason reliably, understand the limits of reasoning, and advance scientific discovery.
+
+I am a Ph.D. student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, where I lead the reasoning team. I am advised by [Prof. Bo Han](https://bhanml.github.io/) and collaborate with [Prof. Jiangchao Yao](https://sunarker.github.io/).
+
+I was a visiting student at Stanford University's [STAIR Lab](https://stair.cs.stanford.edu/team/) (January–July 2025), working with [Prof. Sanmi Koyejo](https://cs.stanford.edu/~sanmi/). Before that, I was a visiting student at Tsinghua University's [LARS Group](https://lars-group.github.io/pages/group.html) (January 2021–May 2024), working with [Prof. Quanming Yao](https://lars-group.github.io/) and [Prof. Yongqi Zhang](https://yzhangee.github.io/).
+
 <p>
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-header-mobile-dark.svg">
@@ -7,19 +15,11 @@
   </picture>
 </p>
 
-# Hi, I'm Zhanke (Andrew) Zhou
-
 <p>
   <a href="https://andrewzhou924.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-website-dark.svg"><img src="./assets/link-website-light.svg" width="108" height="38" alt="Website"></picture></a>
   <a href="https://scholar.google.com/citations?user=GVXErr0AAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-scholar-dark.svg"><img src="./assets/link-scholar-light.svg" width="148" height="38" alt="Google Scholar"></picture></a>
   <a href="mailto:andrewzhou924@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img src="./assets/link-email-light.svg" width="88" height="38" alt="Email"></picture></a>
 </p>
-
-I investigate **trustworthy machine reasoning with foundation models**: how to reason reliably, understand the limits of reasoning, and advance scientific discovery.
-
-I am a Ph.D. student in the [TMLR Group](https://bhanml.github.io/group.html) at Hong Kong Baptist University, where I lead the reasoning team. I am advised by [Prof. Bo Han](https://bhanml.github.io/) and collaborate with [Prof. Jiangchao Yao](https://sunarker.github.io/).
-
-I was a visiting student at Stanford University's [STAIR Lab](https://stair.cs.stanford.edu/team/) (January–July 2025), working with [Prof. Sanmi Koyejo](https://cs.stanford.edu/~sanmi/). Before that, I was a visiting student at Tsinghua University's [LARS Group](https://lars-group.github.io/pages/group.html) (January 2021–May 2024), working with [Prof. Quanming Yao](https://lars-group.github.io/) and [Prof. Yongqi Zhang](https://yzhangee.github.io/).
 
 ## Research foundations: Alpha systems
 
