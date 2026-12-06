@@ -21,13 +21,13 @@ Previously, I was a visiting student at Stanford University's [STAIR Lab](https:
 
 ## Alpha systems
 
-**Solve → Measure → Improve.** AlphaApollo solves tasks, AlphaDiana evaluates the evidence, and AlphaHebe selects updates for future runs.
+**Reason → Measure → Improve.** AlphaApollo solves tasks, AlphaDiana evaluates the evidence, and AlphaHebe selects updates for future runs.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-mobile-dark.png">
   <source media="(max-width: 600px)" srcset="./assets/alpha-systems-loop-mobile-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-dark.png">
-  <img src="./assets/alpha-systems-loop.png" width="100%" alt="AlphaApollo produces solutions and traces; AlphaDiana returns scores and diagnostics; AlphaHebe selects model and harness updates for the next run.">
+  <img src="./assets/alpha-systems-loop.png" width="100%" alt="AlphaApollo reasons, AlphaDiana measures, and AlphaHebe improves. Improvements feed back into the next reasoning run.">
 </picture>
 
 - **[AlphaApollo](https://alphaapollo.org/)** — Agentic reasoning across mathematics, software, biology, and robotics. [Code](https://github.com/tmlr-group/AlphaApollo) · [Paper](https://arxiv.org/abs/2510.06261)
