@@ -5,6 +5,8 @@
   <img src="./assets/profile-header-light.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models. AlphaApollo reasons, AlphaDiana measures, and AlphaHebe improves, feeding updates back into the next run.">
 </picture>
 
+# Hi, I'm Zhanke (Andrew) Zhou
+
 <p>
   <a href="https://andrewzhou924.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-website-dark.svg"><img src="./assets/link-website-light.svg" width="108" height="38" alt="Website"></picture></a>
   <a href="https://scholar.google.com/citations?user=GVXErr0AAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-scholar-dark.svg"><img src="./assets/link-scholar-light.svg" width="148" height="38" alt="Google Scholar"></picture></a>
