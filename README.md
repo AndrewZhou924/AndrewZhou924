@@ -71,9 +71,10 @@ Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus
 - **[AR-Bench (ICML&nbsp;2025)](https://arxiv.org/abs/2506.08295)**： Evaluating reasoning and question asking when key&nbsp;information&nbsp;is&nbsp;missing.
 - **[NoRa (NeurIPS&nbsp;2024)](https://arxiv.org/abs/2410.23856)**： Studying how noisy rationales in prompting examples affect a&nbsp;model's&nbsp;final&nbsp;answer.
 - **[DeepInception (NeurIPS&nbsp;2024 SafeGenAI&nbsp;Workshop)](https://arxiv.org/abs/2311.03191)**： Probing language-model safety&nbsp;with&nbsp;jailbreak&nbsp;prompts.
+- **[Graph Reconstruction Attacks (ICML&nbsp;2023)](https://arxiv.org/abs/2306.09104)**： Studying graph privacy leakage through Markov chain&nbsp;attacks&nbsp;and&nbsp;defenses.
 
 <details>
-<summary>More in this topic · 8 papers</summary>
+<summary>More in this topic · 7 papers</summary>
 
 - [CertJudge (ICML&nbsp;2026 AI&nbsp;for&nbsp;Math&nbsp;Workshop)](https://openreview.net/pdf?id=xmHP3UhGQ8)： Testing LLM judges through falsifiable checks on&nbsp;Lean&nbsp;4&nbsp;artifacts.
 - [SATBench (EMNLP&nbsp;2025)](https://aclanthology.org/2025.emnlp-main.1716/)： Evaluating logical reasoning with automatically generated SAT puzzles&nbsp;of&nbsp;controllable&nbsp;difficulty.
@@ -82,7 +83,6 @@ Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus
 - [NTTA (ICLR&nbsp;2025)](https://arxiv.org/abs/2502.14604)： Separating classification and noise detection in vision-language models&nbsp;at&nbsp;test&nbsp;time.
 - [EOE (ICML&nbsp;2024)](https://arxiv.org/abs/2406.00806)： Zero-shot outlier detection using class labels&nbsp;generated&nbsp;by&nbsp;LLMs.
 - [Fairness Surrogates (TMLR&nbsp;2024)](https://arxiv.org/abs/2310.11211)： Reducing gaps between fairness definitions and surrogate objectives to improve&nbsp;fairness&nbsp;and&nbsp;stability.
-- [Graph Reconstruction Attacks (ICML&nbsp;2023)](https://arxiv.org/abs/2306.09104)： Studying graph privacy leakage through Markov chain&nbsp;attacks&nbsp;and&nbsp;defenses.
 
 </details>
 
