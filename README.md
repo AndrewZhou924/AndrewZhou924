@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-header-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
-  <img src="./assets/profile-header-light.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models — Reason (AlphaApollo), Measure (AlphaDiana), Improve (AlphaHebe).">
+  <img src="./assets/profile-header-light.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models. AlphaApollo reasons, AlphaDiana measures, and AlphaHebe improves, feeding updates back into the next run.">
 </picture>
 
 <p>
@@ -29,7 +29,7 @@ I was a visiting student at Stanford University's [STAIR Lab](https://stair.cs.s
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-mobile-dark.png">
   <source media="(max-width: 600px)" srcset="./assets/alpha-systems-loop-mobile-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-dark.png">
-  <img src="./assets/alpha-systems-loop.png" width="100%" alt="AlphaApollo reasons, AlphaDiana measures, and AlphaHebe improves. Improvements feed back into the next reasoning run.">
+  <img src="./assets/alpha-systems-loop.png" width="100%" alt="AlphaApollo plans, acts, and checks with models, tools, skills, and memory, producing results and execution traces. AlphaDiana measures verifier scores, failure modes, and resource use. AlphaHebe proposes, evaluates, and selects harness or model updates for future runs.">
 </picture>
 
 ## Research topics: Methodology, evaluation, and application

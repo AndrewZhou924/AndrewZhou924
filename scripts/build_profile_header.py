@@ -47,21 +47,27 @@ def logo(key, x, y, size):
 
 
 def system_marks(p, mobile):
-    positions = [110, 300, 490] if mobile else [840, 972, 1104]
-    y, radius, size = (276, 34, 48) if mobile else (106, 30, 42)
-    out = []
+    positions = [100, 300, 500] if mobile else [800, 960, 1120]
+    y, radius, size = (280, 32, 46) if mobile else (82, 26, 38)
+    left, right, bottom = (36, 564, 414) if mobile else (748, 1172, 196)
+    green = p["colors"][2]
+    out = [
+        f'<path d="M{positions[2]+radius} {y}H{right-14}Q{right} {y} {right} {y+14}V{bottom-14}Q{right} {bottom} {right-14} {bottom}H{left+14}Q{left} {bottom} {left} {bottom-14}V{y+14}Q{left} {y} {left+14} {y}H{positions[0]-radius} M{positions[0]-radius-6} {y-4}L{positions[0]-radius} {y}L{positions[0]-radius-6} {y+4}" fill="none" stroke="{green}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+    ]
     for start, end in zip(positions, positions[1:]):
         x1, x2 = start + radius + 14, end - radius - 14
-        out.append(f'<path d="M{x1} {y}H{x2} M{x2-5} {y-4}L{x2} {y}L{x2-5} {y+4}" fill="none" stroke="{p["line"]}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>')
-    for x, key, label, color in zip(
+        out.append(f'<path d="M{x1} {y}H{x2} M{x2-5} {y-4}L{x2} {y}L{x2-5} {y+4}" fill="none" stroke="{p["muted"]}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>')
+    for x, key, name, label, color in zip(
         positions,
         ["alphaapollo", "alphadiana", "alphahebe"],
+        ["AlphaApollo", "AlphaDiana", "AlphaHebe"],
         ["Reason", "Measure", "Improve"],
         p["colors"],
     ):
         out.append(f'<circle cx="{x}" cy="{y}" r="{radius}" fill="#FFFFFF" stroke="{p["line"]}" stroke-width="1.25"/>')
         out.append(logo(key, x-size/2, y-size/2, size))
-        out.append(text(x, y+66, label, 28 if mobile else 24, color, 500, 'text-anchor="middle"', font=HEADER_FONT))
+        out.append(text(x, y+66 if mobile else y+58, label, 28 if mobile else 24, color, 500, 'text-anchor="middle"', font=HEADER_FONT))
+        out.append(text(x, y+98 if mobile else y+85, name, 20 if mobile else 16, p["muted"], 400, 'text-anchor="middle"', font=HEADER_FONT))
     return out
 
 
@@ -73,21 +79,22 @@ def header(dark, mobile):
         line="#38535C" if dark else "#D4E0D8",
         colors=("#E8A0A6", "#8DBBDC", "#93C9B0") if dark else ("#A45662", "#467A9F", "#3F8064"),
     )
-    width, height = (600, 376) if mobile else (1200, 232)
+    width, height = (600, 444) if mobile else (1200, 232)
     out = svg_start(width, height, "Trustworthy Machine Reasoning with Foundation Models", "Reason with AlphaApollo. Measure with AlphaDiana. Improve with AlphaHebe.")
     out.append(f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="22" fill="{p["bg"]}" stroke="{p["line"]}"/>')
     if mobile:
         out += [
             text(32, 42, "Research topic", 19, p["muted"], font=HEADER_FONT),
             text(32, 100, "Trustworthy Machine", 38, p["ink"], 500, font=HEADER_FONT),
-            text(32, 146, "Reasoning with", 38, p["ink"], 500, font=HEADER_FONT),
-            text(32, 192, "Foundation Models", 38, p["ink"], 500, font=HEADER_FONT),
+            text(32, 153, "Reasoning with", 38, p["ink"], 500, font=HEADER_FONT),
+            text(32, 206, "Foundation Models", 38, p["ink"], 500, font=HEADER_FONT),
         ]
     else:
         out += [
-            text(48, 51, "Research topic", 18, p["muted"], font=HEADER_FONT),
-            text(48, 108, "Trustworthy Machine Reasoning", 40, p["ink"], 500, font=HEADER_FONT),
-            text(48, 161, "with Foundation Models", 40, p["ink"], 500, font=HEADER_FONT),
+            text(42, 51, "Research topic", 18, p["muted"], font=HEADER_FONT),
+            text(42, 108, "Trustworthy Machine Reasoning", 38, p["ink"], 500, font=HEADER_FONT),
+            text(42, 161, "with Foundation Models", 38, p["ink"], 500, font=HEADER_FONT),
+            f'<path d="M710 36V196" stroke="{p["line"]}" stroke-width="1"/>',
         ]
     out += system_marks(p, mobile)
     out += ['</svg>', '']
