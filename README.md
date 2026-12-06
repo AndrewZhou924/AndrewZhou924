@@ -1,16 +1,18 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
-  <img src="./assets/profile-header-light.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models. AlphaApollo reasons, AlphaDiana measures, and AlphaHebe improves, feeding updates back into the next run.">
-</picture>
+<p>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-header-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
+    <img src="./assets/profile-header-light.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models. AlphaApollo reasons, AlphaDiana measures, and AlphaHebe improves, feeding updates back into the next run.">
+  </picture>
+</p>
 
 # Hi, I'm Zhanke (Andrew) Zhou
 
 <p>
   <a href="https://andrewzhou924.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-website-dark.svg"><img src="./assets/link-website-light.svg" width="108" height="38" alt="Website"></picture></a>
   <a href="https://scholar.google.com/citations?user=GVXErr0AAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-scholar-dark.svg"><img src="./assets/link-scholar-light.svg" width="148" height="38" alt="Google Scholar"></picture></a>
-  <a href="mailto:cszkzhou@comp.hkbu.edu.hk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img src="./assets/link-email-light.svg" width="88" height="38" alt="Email"></picture></a>
+  <a href="mailto:andrewzhou924@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img src="./assets/link-email-light.svg" width="88" height="38" alt="Email"></picture></a>
 </p>
 
 I investigate **trustworthy machine reasoning with foundation models**: how to reason reliably, understand the limits of reasoning, and advance scientific discovery.
@@ -25,22 +27,24 @@ I was a visiting student at Stanford University's [STAIR Lab](https://stair.cs.s
 
 - **[AlphaApollo](https://alphaapollo.org/)** — Combines models, tools, and skills for reasoning across mathematics, software, biology, and robotics. [Code](https://github.com/tmlr-group/AlphaApollo) · [Paper](https://arxiv.org/abs/2510.06261)
 - **[AlphaDiana](https://alphadiana.org/)** — Evaluates agent capabilities, failures, and computational cost on verifiable tasks. [Code](https://github.com/tmlr-group/AlphaDiana) · [Paper](https://arxiv.org/abs/2610.20675)
-- **[AlphaHebe](https://alphahebe.org/)** — Improves models and agent harnesses by evaluating candidate updates under a fixed budget. [Code](https://github.com/tmlr-group/AlphaHebe)
+- **[AlphaHebe](https://alphahebe.org/)** — Uses task feedback to propose, evaluate, and select model and agent harness updates within a defined budget. [Code](https://github.com/tmlr-group/AlphaHebe)
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-mobile-dark.png">
-  <source media="(max-width: 600px)" srcset="./assets/alpha-systems-loop-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-dark.png">
-  <img src="./assets/alpha-systems-loop.png" width="100%" alt="AlphaApollo plans, acts, and checks with models, tools, skills, and memory, producing results and execution traces. AlphaDiana measures verifier scores, failure modes, and resource use. AlphaHebe proposes, evaluates, and selects harness or model updates for future runs.">
-</picture>
+<p>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-mobile-dark.png">
+    <source media="(max-width: 600px)" srcset="./assets/alpha-systems-loop-mobile-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/alpha-systems-loop-dark.png">
+    <img src="./assets/alpha-systems-loop.png" width="100%" alt="AlphaApollo plans, acts, and checks with models, tools, skills, and memory, producing results and execution traces. AlphaDiana measures verifier scores, failure modes, and resource use. AlphaHebe proposes, evaluates, and selects harness or model updates for future runs.">
+  </picture>
+</p>
 
 ## Research topics: Methodology, evaluation, and application
 
-The papers below develop the methods, evaluation tools, and applications that inform the Alpha systems.
+These three topics connect the Alpha systems with my broader work on trustworthy learning and structured data.
 
 ### Topic 1 (Methodology): How to conduct trustworthy reasoning and solve problems?
 
-Learning and coordination methods support **AlphaApollo's reasoning** and **AlphaHebe's model and harness optimization**.
+Learning and coordination methods inform **AlphaApollo's reasoning** and **AlphaHebe's model and harness optimization**.
 
 - **[CoDaPO (ICML 2026)](https://arxiv.org/abs/2606.07950)** — Adaptive policy optimization based on confidence and task difficulty.
 - **[RewardFlow (NeurIPS 2026)](https://arxiv.org/abs/2603.18859)** — Action-level reward estimation from state-graph structure.
