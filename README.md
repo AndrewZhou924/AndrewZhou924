@@ -68,9 +68,9 @@ Learning and coordination methods inform **AlphaApollo's reasoning** and **Alpha
 
 Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus on reasoning limits, robustness, and safety.
 
+- **[Landscape of Thoughts (ICLR 2026)](https://arxiv.org/abs/2503.22165)** — Visualizing the reasoning processes of language models.
 - **[AR-Bench (ICML 2025)](https://arxiv.org/abs/2506.08295)** — Evaluating active reasoning and question asking under incomplete information.
 - **[NoRa (NeurIPS 2024)](https://arxiv.org/abs/2410.23856)** — Understanding how noisy rationales affect chain-of-thought reasoning.
-- **[Landscape of Thoughts (ICLR 2026)](https://arxiv.org/abs/2503.22165)** — Visualizing the reasoning processes of language models.
 - **[DeepInception (NeurIPS 2024 SafeGenAI Workshop)](https://arxiv.org/abs/2311.03191)** — Probing language-model safety with jailbreak prompts.
 
 <details>
