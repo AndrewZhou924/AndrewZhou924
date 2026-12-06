@@ -108,6 +108,6 @@ Applications in spatial reasoning, molecular optimization, and knowledge graphs 
 
 </details>
 
-## Collaborate
+## Research collaborations
 
-We welcome collaborations with **visiting Ph.D. students, research assistants, and undergraduate researchers** interested in trustworthy reasoning and scientific discovery. To discuss opportunities, email [Prof. Bo Han](mailto:bhanml@comp.hkbu.edu.hk) and [me](mailto:cszkzhou@comp.hkbu.edu.hk).
+We welcome collaborations with **visiting Ph.D. students, research assistants, and undergraduate researchers** interested in trustworthy reasoning and scientific discovery. To discuss opportunities, please [email me](mailto:andrewzhou924@gmail.com).
