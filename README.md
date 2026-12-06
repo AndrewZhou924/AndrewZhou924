@@ -1,10 +1,8 @@
-## Hi! I am Zhanke (Andrew) Zhou
+## Hi! I am Zhanke&nbsp;(Andrew)&nbsp;Zhou
 
 I study **trustworthy machine reasoning with foundation models**, from reliable problem solving&nbsp;to&nbsp;scientific&nbsp;discovery.
 
-I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/).
-
-Previously, I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), Jan–Jul&nbsp;2025), working&nbsp;with&nbsp;[Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/). I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), Jan&nbsp;2021–May&nbsp;2024), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and&nbsp;[Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
+I received my PhD from Hong Kong Baptist University's [TMLR Group](https://bhanml.github.io/group.html), advised by [Prof.&nbsp;Bo&nbsp;Han](https://bhanml.github.io/). I lead the reasoning team and collaborate with&nbsp;[Prof.&nbsp;Jiangchao&nbsp;Yao](https://sunarker.github.io/). Previously, I was a visiting student at **Stanford University** ([STAIR Lab](https://stair.cs.stanford.edu/team/), Jan–Jul&nbsp;2025), working&nbsp;with&nbsp;[Prof.&nbsp;Sanmi&nbsp;Koyejo](https://cs.stanford.edu/~sanmi/). I was a visiting student at **Tsinghua University** ([LARS Group](https://lars-group.github.io/pages/group.html), Jan&nbsp;2021–May&nbsp;2024), working with [Prof.&nbsp;Quanming&nbsp;Yao](https://lars-group.github.io/) and&nbsp;[Prof.&nbsp;Yongqi&nbsp;Zhang](https://yzhangee.github.io/).
 
 [Website](https://andrewzhou924.github.io/) · [Google&nbsp;Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) · [Email](mailto:andrewzhou924@gmail.com)
 
@@ -38,11 +36,9 @@ Previously, I was a visiting student at **Stanford University** ([STAIR Lab](htt
 
 ## Research topics
 
-Three research topics connect the Alpha systems with trustworthy learning&nbsp;and&nbsp;structured&nbsp;data.
+These three topics connect the Alpha systems with my research on trustworthy learning&nbsp;and&nbsp;machine&nbsp;reasoning.
 
-### Topic 1 (Methodology)
-
-*How to conduct trustworthy reasoning&nbsp;and&nbsp;solve&nbsp;problems?*
+**Topic 1 (Methodology):** *How to conduct trustworthy reasoning&nbsp;and&nbsp;solve&nbsp;problems?*
 
 Learning and coordination methods inform **AlphaApollo's reasoning** and **AlphaHebe's model&nbsp;and&nbsp;harness&nbsp;optimization**.
 
@@ -64,9 +60,7 @@ Learning and coordination methods inform **AlphaApollo's reasoning** and **Alpha
 
 </details>
 
-### Topic 2 (Evaluation)
-
-*Where is the boundary of reasoning&nbsp;capabilities,&nbsp;and&nbsp;why?*
+**Topic 2 (Evaluation):** *Where is the boundary of reasoning&nbsp;capabilities,&nbsp;and&nbsp;why?*
 
 Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus on reasoning limits,&nbsp;robustness,&nbsp;and&nbsp;safety.
 
@@ -89,9 +83,7 @@ Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus
 
 </details>
 
-### Topic 3 (Application)
-
-*How to boost scientific discovery and&nbsp;solve&nbsp;real‑world&nbsp;problems?*
+**Topic 3 (Application):** *How to boost scientific discovery and&nbsp;solve&nbsp;real‑world&nbsp;problems?*
 
 Applications in spatial reasoning, molecules, and knowledge graphs connect the loop&nbsp;to&nbsp;scientific&nbsp;discovery.
 
