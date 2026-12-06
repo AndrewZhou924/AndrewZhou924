@@ -40,50 +40,29 @@ Previously, I was a visiting student at Stanford University's [STAIR Lab](https:
 
 The Alpha systems connect three questions that run through my research. **Methodology** develops reasoning and learning mechanisms; **evaluation** tests their limits; **application** grounds them in scientific and practical problems.
 
-### Methodology of Trustworthy Machine Reasoning
+### Topic 1 (Methodology): How to conduct trustworthy reasoning and solve problems?
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/research-methodology-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/research-methodology-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/research-methodology-dark.svg">
-  <img src="./assets/research-methodology-light.svg" width="100%" alt="How to conduct trustworthy reasoning and solve problems?">
-</picture>
-
-This thread informs **Apollo's task execution** and **Hebe's model and harness improvement**, from reinforcement learning to multi-agent coordination.
+This topic informs **Apollo's task execution** and **Hebe's model and harness improvement**, from reinforcement learning to multi-agent coordination.
 
 - **[CoDaPO](https://arxiv.org/abs/2606.07950)** — Confidence- and difficulty-adaptive policy optimization for LLM reasoning. *ICML 2026*
 - **[RewardFlow](https://arxiv.org/abs/2603.18859)** — Estimating action-level rewards from state-graph topology. *NeurIPS 2026*
 - **[ECON](https://arxiv.org/abs/2506.08292)** — Belief-driven multi-agent reasoning through Bayesian Nash equilibrium. *ICML 2025*
 - **[Co-rewarding](https://openreview.net/forum?id=fDk95XPsCU)** — Self-supervised reinforcement learning for reasoning. *ICLR 2026*
 
-**More in this theme:** [TACA](https://arxiv.org/abs/2611.11330) · [Multi-agent Communication](https://arxiv.org/abs/2610.03769) · [Multi-token Prediction](https://arxiv.org/abs/2611.31966) · [DyPO](https://openreview.net/pdf?id=OWDBiMKYdo) · [Causal Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/33669) · [RGIB](https://arxiv.org/abs/2311.01196) · [CoPA](https://arxiv.org/abs/2410.12474)
+**More in this topic:** [TACA](https://arxiv.org/abs/2611.11330) · [Multi-agent Communication](https://arxiv.org/abs/2610.03769) · [Multi-token Prediction](https://arxiv.org/abs/2611.31966) · [DyPO](https://openreview.net/pdf?id=OWDBiMKYdo) · [Causal Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/33669) · [RGIB](https://arxiv.org/abs/2311.01196) · [CoPA](https://arxiv.org/abs/2410.12474)
 
-### Evaluation of Trustworthy Machine Reasoning
+### Topic 2 (Evaluation): Where is the boundary of reasoning capabilities, and why?
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/research-evaluation-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/research-evaluation-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/research-evaluation-dark.svg">
-  <img src="./assets/research-evaluation-light.svg" width="100%" alt="Where is the boundary of reasoning capabilities, and why?">
-</picture>
-
-This thread motivates **Diana's evaluation and diagnostics**: understanding capability, robustness, safety, and the evidence needed to trust a result.
+This topic motivates **Diana's evaluation and diagnostics**: understanding capability, robustness, safety, and the evidence needed to trust a result.
 
 - **[AR-Bench](https://arxiv.org/abs/2506.08295)** — Active reasoning and question asking under incomplete information. *ICML 2025*
 - **[NoRa](https://arxiv.org/abs/2410.23856)** — Robustness of chain-of-thought reasoning to noisy rationales. *NeurIPS 2024*
 - **[Landscape of Thoughts](https://arxiv.org/abs/2503.22165)** — Visualizing the reasoning process of language models. *ICLR 2026*
 - **[DeepInception](https://arxiv.org/abs/2311.03191)** — Probing language-model safety through jailbreak prompts. *NeurIPS 2024 SafeGenAI Workshop*
 
-**More in this theme:** [SATBench](https://aclanthology.org/2025.emnlp-main.1716/) · [VeriBench](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) · [CertJudge](https://openreview.net/pdf?id=xmHP3UhGQ8) · [G-effect](https://arxiv.org/abs/2502.19301) · [NTTA](https://arxiv.org/abs/2502.14604) · [EOE](https://arxiv.org/abs/2406.00806) · [Graph Reconstruction Attacks](https://arxiv.org/abs/2306.09104) · [Fairness Surrogates](https://arxiv.org/abs/2310.11211)
+**More in this topic:** [SATBench](https://aclanthology.org/2025.emnlp-main.1716/) · [VeriBench](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) · [CertJudge](https://openreview.net/pdf?id=xmHP3UhGQ8) · [G-effect](https://arxiv.org/abs/2502.19301) · [NTTA](https://arxiv.org/abs/2502.14604) · [EOE](https://arxiv.org/abs/2406.00806) · [Graph Reconstruction Attacks](https://arxiv.org/abs/2306.09104) · [Fairness Surrogates](https://arxiv.org/abs/2310.11211)
 
-### Application of Trustworthy Machine Reasoning
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/research-application-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/research-application-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/research-application-dark.svg">
-  <img src="./assets/research-application-light.svg" width="100%" alt="How to boost scientific discovery and solve real-world problems?">
-</picture>
+### Topic 3 (Application): How to boost scientific discovery and solve real-world problems?
 
 Molecular optimization, symbolic regression, and other scientific tasks give the **Apollo–Diana–Hebe loop** concrete problems to solve and outcomes to evaluate.
 
@@ -92,7 +71,7 @@ Molecular optimization, symbolic regression, and other scientific tasks give the
 - **[Deliberate Evolution](https://arxiv.org/abs/2606.04360)** — Agentic reasoning for sample-efficient symbolic regression. *ICML 2026*
 - **[Neural Atoms](https://arxiv.org/abs/2311.01276)** — Propagating long-range interactions in molecular graphs. *ICLR 2024*
 
-**More in this theme:** [Spatial Harness](https://spatial-harness.github.io/) · [Physics Reasoner](https://aclanthology.org/2025.coling-main.747/) · [One-shot Subgraph Reasoning](https://arxiv.org/abs/2403.10231) · [AdaProp](https://arxiv.org/abs/2205.15319) · [KGTuner](https://arxiv.org/abs/2205.02460) · [Federated RL for WiFi](https://ieeexplore.ieee.org/document/9348485/)
+**More in this topic:** [Spatial Harness](https://spatial-harness.github.io/) · [Physics Reasoner](https://aclanthology.org/2025.coling-main.747/) · [One-shot Subgraph Reasoning](https://arxiv.org/abs/2403.10231) · [AdaProp](https://arxiv.org/abs/2205.15319) · [KGTuner](https://arxiv.org/abs/2205.02460) · [Federated RL for WiFi](https://ieeexplore.ieee.org/document/9348485/)
 
 Publication details, authors, code, and talks are on my [website](https://andrewzhou924.github.io/#-core-publications). [Google Scholar](https://scholar.google.com/citations?user=GVXErr0AAAAJ&hl=en) includes the full record and preprints.
 
@@ -103,7 +82,7 @@ We welcome collaborations with **visiting Ph.D. students, research assistants, a
 <!--
 Paper coverage checked against all 42 Google Scholar records on 2026-12-05:
 28 conference/journal papers and 5 workshop papers, grouped by research topic.
-Topic connections describe research themes, not a claim that every paper is implemented in an Alpha system.
+Topic connections describe research topics, not a claim that every paper is implemented in an Alpha system.
 Original logos, checked 2026-12-05:
 https://alphaapollo.org/img/brand/red-a-logo.svg
 https://alphadiana.org/img/brand/blue-arrow-logo.svg
