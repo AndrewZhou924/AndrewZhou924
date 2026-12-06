@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-header-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
-  <img src="./assets/profile-header-light.svg" width="100%" alt="Zhanke (Andrew) Zhou — Trustworthy machine reasoning. Reason. Verify. Improve. Foundation models for scientific discovery.">
+  <img src="./assets/profile-header-light.svg" width="100%" alt="Trustworthy Machine Reasoning with Foundation Models — Reason (AlphaApollo), Measure (AlphaDiana), Improve (AlphaHebe).">
 </picture>
 
 <p>

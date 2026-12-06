@@ -1,7 +1,7 @@
 """Build the profile's SVG identity, navigation, and research accents.
 
 All artwork is local, deterministic, and dependency-free. Official logo paths
-are embedded unchanged in the desktop header; their source files stay intact.
+are embedded unchanged in both header layouts; their source files stay intact.
 """
 
 from html import escape
@@ -11,6 +11,7 @@ import re
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 FONT = "Arial, Helvetica, sans-serif"
+HEADER_FONT = "Avenir Next, Avenir, Trebuchet MS, sans-serif"
 
 
 def palette(dark):
@@ -33,8 +34,8 @@ def svg_start(width, height, title, description=""):
     ]
 
 
-def text(x, y, value, size, color, weight=400, extra=""):
-    return f'<text x="{x}" y="{y}" font-family="{FONT}" font-size="{size}" font-weight="{weight}" fill="{color}" {extra}>{escape(value)}</text>'
+def text(x, y, value, size, color, weight=400, extra="", font=FONT):
+    return f'<text x="{x}" y="{y}" font-family="{font}" font-size="{size}" font-weight="{weight}" fill="{color}" {extra}>{escape(value)}</text>'
 
 
 def logo(key, x, y, size):
@@ -45,70 +46,51 @@ def logo(key, x, y, size):
     return f'<g transform="translate({x},{y}) scale({size / 1254})">{paths}</g>'
 
 
-def orbit(p, mobile):
-    if mobile:
-        cx, cy, r = 470, 210, 66
-        nodes = [(470, 144), (527, 243), (413, 243)]
-    else:
-        cx, cy, r = 986, 180, 124
-        nodes = [(986, 56), (1093, 242), (879, 242)]
-    out = [
-        f'<circle cx="{cx}" cy="{cy}" r="{r + 25}" fill="none" stroke="{p["line"]}" stroke-dasharray="2 10"/>',
-        f'<circle cx="{cx}" cy="{cy}" r="{r - 28}" fill="none" stroke="{p["line"]}"/>',
-    ]
-    for i in range(3):
-        x1, y1 = nodes[i]
-        x2, y2 = nodes[(i + 1) % 3]
-        out.append(f'<path d="M{x1} {y1} Q{cx} {cy} {x2} {y2}" fill="none" stroke="{p["colors"][i]}" stroke-width="2" opacity=".65"/>')
-    for i, ((x, y), key) in enumerate(zip(nodes, ["alphaapollo", "alphadiana", "alphahebe"])):
-        color = p["colors"][i]
-        if mobile:
-            out.append(f'<circle cx="{x}" cy="{y}" r="9" fill="{color}"/>')
-            out.append(f'<circle cx="{x}" cy="{y}" r="15" fill="none" stroke="{color}" opacity=".3"/>')
-        else:
-            out.append(f'<circle cx="{x}" cy="{y}" r="34" fill="#FFFFFF" stroke="{color}" stroke-width="2"/>')
-            out.append(logo(key, x-23, y-23, 46))
+def system_marks(p, mobile):
+    positions = [110, 300, 490] if mobile else [840, 972, 1104]
+    y, radius, size = (276, 34, 48) if mobile else (106, 30, 42)
+    out = []
+    for start, end in zip(positions, positions[1:]):
+        x1, x2 = start + radius + 14, end - radius - 14
+        out.append(f'<path d="M{x1} {y}H{x2} M{x2-5} {y-4}L{x2} {y}L{x2-5} {y+4}" fill="none" stroke="{p["line"]}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>')
+    for x, key, label, color in zip(
+        positions,
+        ["alphaapollo", "alphadiana", "alphahebe"],
+        ["Reason", "Measure", "Improve"],
+        p["colors"],
+    ):
+        out.append(f'<circle cx="{x}" cy="{y}" r="{radius}" fill="#FFFFFF" stroke="{p["line"]}" stroke-width="1.25"/>')
+        out.append(logo(key, x-size/2, y-size/2, size))
+        out.append(text(x, y+66, label, 28 if mobile else 24, color, 500, 'text-anchor="middle"', font=HEADER_FONT))
     return out
 
 
 def header(dark, mobile):
-    p = palette(dark)
-    width, height = (600, 390) if mobile else (1200, 360)
-    out = svg_start(width, height, "Zhanke (Andrew) Zhou", "Trustworthy machine reasoning. Reason. Verify. Improve. Foundation models for scientific discovery.")
-    out += [
-        f'<defs><linearGradient id="background"><stop stop-color="{p["bg"]}"/><stop offset="1" stop-color="{p["end"]}"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="{width-2}" height="{height-2}" rx="22"/></clipPath></defs>',
-        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="22" fill="url(#background)" stroke="{p["line"]}"/>',
-        '<g clip-path="url(#frame)">',
-    ]
-    if not mobile:
-        for x in range(796, 1190, 26):
-            for y in range(20, 340, 26):
-                out.append(f'<circle cx="{x}" cy="{y}" r="1" fill="{p["muted"]}" opacity=".16"/>')
-    out += orbit(p, mobile)
+    p = dict(
+        bg="#13242C" if dark else "#F7F9F7",
+        ink="#E5EEEB" if dark else "#243C40",
+        muted="#A1B5B6" if dark else "#647C7B",
+        line="#38535C" if dark else "#D4E0D8",
+        colors=("#E8A0A6", "#8DBBDC", "#93C9B0") if dark else ("#A45662", "#467A9F", "#3F8064"),
+    )
+    width, height = (600, 376) if mobile else (1200, 232)
+    out = svg_start(width, height, "Trustworthy Machine Reasoning with Foundation Models", "Reason with AlphaApollo. Measure with AlphaDiana. Improve with AlphaHebe.")
+    out.append(f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="22" fill="{p["bg"]}" stroke="{p["line"]}"/>')
     if mobile:
         out += [
-            text(30, 42, "TRUSTWORTHY MACHINE REASONING", 15, p["muted"], 600, 'letter-spacing="1.3"'),
-            text(28, 104, "Zhanke (Andrew) Zhou", 46, p["ink"], 700, 'letter-spacing="-1.5"'),
-            text(30, 171, "Reason. Verify.", 38, p["ink"], 700, 'letter-spacing="-1"'),
-            text(30, 218, "Improve.", 38, p["ink"], 700, 'letter-spacing="-1"'),
-            text(30, 278, "Foundation models", 24, p["muted"]),
-            text(30, 311, "for scientific discovery", 24, p["muted"]),
+            text(32, 42, "Research topic", 19, p["muted"], font=HEADER_FONT),
+            text(32, 100, "Trustworthy Machine", 38, p["ink"], 500, font=HEADER_FONT),
+            text(32, 146, "Reasoning with", 38, p["ink"], 500, font=HEADER_FONT),
+            text(32, 192, "Foundation Models", 38, p["ink"], 500, font=HEADER_FONT),
         ]
-        positions = [(30, "METHODOLOGY"), (229, "EVALUATION"), (410, "APPLICATION")]
-        y = 357
     else:
         out += [
-            text(48, 54, "TRUSTWORTHY MACHINE REASONING", 18, p["muted"], 600, 'letter-spacing="2"'),
-            text(44, 134, "Zhanke (Andrew) Zhou", 64, p["ink"], 700, 'letter-spacing="-2"'),
-            text(48, 209, "Reason. Verify. Improve.", 40, p["ink"], 700, 'letter-spacing="-1"'),
-            text(48, 257, "Foundation models for scientific discovery", 25, p["muted"]),
+            text(48, 51, "Research topic", 18, p["muted"], font=HEADER_FONT),
+            text(48, 108, "Trustworthy Machine Reasoning", 40, p["ink"], 500, font=HEADER_FONT),
+            text(48, 161, "with Foundation Models", 40, p["ink"], 500, font=HEADER_FONT),
         ]
-        positions = [(48, "METHODOLOGY"), (278, "EVALUATION"), (476, "APPLICATION")]
-        y = 321
-    for (x, label), color in zip(positions, p["colors"]):
-        out.append(f'<rect x="{x}" y="{y-14}" width="3" height="16" rx="1.5" fill="{color}"/>')
-        out.append(text(x+12, y, label, 15, color, 700, 'letter-spacing=".7"'))
-    out += ['</g>', '</svg>', '']
+    out += system_marks(p, mobile)
+    out += ['</svg>', '']
     return "\n".join(out)
 
 
