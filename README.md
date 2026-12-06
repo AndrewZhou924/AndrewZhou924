@@ -42,36 +42,36 @@ The papers below develop the methods, evaluation tools, and applications that in
 
 Learning and coordination methods support **AlphaApollo's reasoning** and **AlphaHebe's model and harness optimization**.
 
-- **[CoDaPO](https://arxiv.org/abs/2606.07950)** — Adaptive policy optimization based on confidence and task difficulty. *ICML 2026*
-- **[RewardFlow](https://arxiv.org/abs/2603.18859)** — Action-level reward estimation from state-graph structure. *NeurIPS 2026*
-- **[TACA](https://arxiv.org/abs/2611.11330)** — Transition-aware credit assignment for reliable tool use in agentic reinforcement learning. *NeurIPS 2026*
-- **[ECON](https://arxiv.org/abs/2506.08292)** — Belief-driven multi-agent reasoning through Bayesian Nash equilibrium. *ICML 2025*
-- **[Co-rewarding](https://openreview.net/forum?id=fDk95XPsCU)** — Self-supervised reinforcement learning to improve reasoning. *ICLR 2026*
+- **[CoDaPO (ICML 2026)](https://arxiv.org/abs/2606.07950)** — Adaptive policy optimization based on confidence and task difficulty.
+- **[RewardFlow (NeurIPS 2026)](https://arxiv.org/abs/2603.18859)** — Action-level reward estimation from state-graph structure.
+- **[TACA (NeurIPS 2026)](https://arxiv.org/abs/2611.11330)** — Transition-aware credit assignment for reliable tool use in agentic reinforcement learning.
+- **[ECON (ICML 2025)](https://arxiv.org/abs/2506.08292)** — Belief-driven multi-agent reasoning through Bayesian Nash equilibrium.
+- **[Co-rewarding (ICLR 2026)](https://openreview.net/forum?id=fDk95XPsCU)** — Self-supervised reinforcement learning to improve reasoning.
 
-**More in this topic:** [Multi-agent Communication](https://arxiv.org/abs/2610.03769) · [Multi-token Prediction](https://arxiv.org/abs/2611.31966) · [DyPO](https://openreview.net/pdf?id=OWDBiMKYdo) · [Causal Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/33669) · [RGIB](https://arxiv.org/abs/2311.01196) · [CoPA](https://arxiv.org/abs/2410.12474)
+**More in this topic:** [Multi-agent Communication (NeurIPS 2026)](https://arxiv.org/abs/2610.03769) · [Multi-token Prediction (NeurIPS 2026)](https://arxiv.org/abs/2611.31966) · [DyPO (ICML 2025 Workshop)](https://openreview.net/pdf?id=OWDBiMKYdo) · [Causal Reasoning (AAAI 2025)](https://ojs.aaai.org/index.php/AAAI/article/view/33669) · [RGIB (NeurIPS 2023)](https://arxiv.org/abs/2311.01196) · [CoPA (NeurIPS 2024)](https://arxiv.org/abs/2410.12474)
 
 ### Topic 2 (Evaluation): Where is the boundary of reasoning capabilities, and why?
 
 Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus on reasoning limits, robustness, and safety.
 
-- **[AR-Bench](https://arxiv.org/abs/2506.08295)** — Evaluating active reasoning and question asking under incomplete information. *ICML 2025*
-- **[NoRa](https://arxiv.org/abs/2410.23856)** — Understanding how noisy rationales affect chain-of-thought reasoning. *NeurIPS 2024*
-- **[Landscape of Thoughts](https://arxiv.org/abs/2503.22165)** — Visualizing the reasoning processes of language models. *ICLR 2026*
-- **[DeepInception](https://arxiv.org/abs/2311.03191)** — Probing language-model safety with jailbreak prompts. *NeurIPS 2024 SafeGenAI Workshop*
+- **[AR-Bench (ICML 2025)](https://arxiv.org/abs/2506.08295)** — Evaluating active reasoning and question asking under incomplete information.
+- **[NoRa (NeurIPS 2024)](https://arxiv.org/abs/2410.23856)** — Understanding how noisy rationales affect chain-of-thought reasoning.
+- **[Landscape of Thoughts (ICLR 2026)](https://arxiv.org/abs/2503.22165)** — Visualizing the reasoning processes of language models.
+- **[DeepInception (NeurIPS 2024 SafeGenAI Workshop)](https://arxiv.org/abs/2311.03191)** — Probing language-model safety with jailbreak prompts.
 
-**More in this topic:** [SATBench](https://aclanthology.org/2025.emnlp-main.1716/) · [VeriBench](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) · [CertJudge](https://openreview.net/pdf?id=xmHP3UhGQ8) · [G-effect](https://arxiv.org/abs/2502.19301) · [NTTA](https://arxiv.org/abs/2502.14604) · [EOE](https://arxiv.org/abs/2406.00806) · [Graph Reconstruction Attacks](https://arxiv.org/abs/2306.09104) · [Fairness Surrogates](https://arxiv.org/abs/2310.11211)
+**More in this topic:** [SATBench (EMNLP 2025)](https://aclanthology.org/2025.emnlp-main.1716/) · [VeriBench (ICML 2025 AI for Math Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) · [CertJudge (ICML 2026 AI for Math Workshop)](https://openreview.net/pdf?id=xmHP3UhGQ8) · [G-effect (ICLR 2025)](https://arxiv.org/abs/2502.19301) · [NTTA (ICLR 2025)](https://arxiv.org/abs/2502.14604) · [EOE (ICML 2024)](https://arxiv.org/abs/2406.00806) · [Graph Reconstruction Attacks (ICML 2023)](https://arxiv.org/abs/2306.09104) · [Fairness Surrogates (TMLR 2024)](https://arxiv.org/abs/2310.11211)
 
 ### Topic 3 (Application): How to boost scientific discovery and solve real-world problems?
 
 Applications in spatial reasoning, molecular optimization, and knowledge graphs connect trustworthy reasoning to scientific and practical problems.
 
-- **[Spatial Harness](https://spatial-harness.github.io/)** — Grounding spatial reasoning in explicit world states and physics-engine feedback. *NeurIPS 2026*
-- **[RePO](https://arxiv.org/abs/2603.05900)** — LLM reasoning for molecular optimization with reference-guided policy learning. *ICLR 2026*
-- **[Learning to Evolve](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC)** — Progress-shaped reinforcement learning for open-ended molecular optimization. *ICML 2026 AI for Math Workshop*
-- **[Neural Atoms](https://arxiv.org/abs/2311.01276)** — Capturing long-range interactions in molecular graphs. *ICLR 2024*
-- **[AdaProp](https://arxiv.org/abs/2205.15319)** — Adaptive graph neural network propagation for efficient knowledge graph reasoning. *KDD 2023*
+- **[Spatial Harness (NeurIPS 2026)](https://spatial-harness.github.io/)** — Grounding spatial reasoning in explicit world states and physics-engine feedback.
+- **[RePO (ICLR 2026)](https://arxiv.org/abs/2603.05900)** — LLM reasoning for molecular optimization with reference-guided policy learning.
+- **[Learning to Evolve (ICML 2026 AI for Math Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:g5m5HwL7SMYC)** — Progress-shaped reinforcement learning for open-ended molecular optimization.
+- **[Neural Atoms (ICLR 2024)](https://arxiv.org/abs/2311.01276)** — Capturing long-range interactions in molecular graphs.
+- **[AdaProp (KDD 2023)](https://arxiv.org/abs/2205.15319)** — Adaptive graph neural network propagation for efficient knowledge graph reasoning.
 
-**More in this topic:** [Deliberate Evolution](https://arxiv.org/abs/2606.04360) · [Physics Reasoner](https://aclanthology.org/2025.coling-main.747/) · [One-shot Subgraph Reasoning](https://arxiv.org/abs/2403.10231) · [KGTuner](https://arxiv.org/abs/2205.02460) · [Federated RL for WiFi](https://ieeexplore.ieee.org/document/9348485/)
+**More in this topic:** [Deliberate Evolution (ICML 2026)](https://arxiv.org/abs/2606.04360) · [Physics Reasoner (COLING 2025)](https://aclanthology.org/2025.coling-main.747/) · [One-shot Subgraph Reasoning (ICLR 2024)](https://arxiv.org/abs/2403.10231) · [KGTuner (ACL 2022)](https://arxiv.org/abs/2205.02460) · [Federated RL for WiFi (VTC 2020-Fall)](https://ieeexplore.ieee.org/document/9348485/)
 
 ## Collaborate
 
