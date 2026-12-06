@@ -55,12 +55,12 @@ Learning and coordination methods inform **AlphaApollo's reasoning** and **Alpha
 <details>
 <summary>More in this topic</summary>
 
-- [Multi-agent Communication (NeurIPS 2026)](https://arxiv.org/abs/2610.03769)
-- [Multi-token Prediction (NeurIPS 2026)](https://arxiv.org/abs/2611.31966)
-- [DyPO (ICML 2025 Workshop)](https://openreview.net/pdf?id=OWDBiMKYdo)
-- [Causal Reasoning (AAAI 2025)](https://ojs.aaai.org/index.php/AAAI/article/view/33669)
-- [RGIB (NeurIPS 2023)](https://arxiv.org/abs/2311.01196)
-- [CoPA (NeurIPS 2024)](https://arxiv.org/abs/2410.12474)
+- [Multi-agent Communication (NeurIPS 2026)](https://arxiv.org/abs/2610.03769) — Explaining when compressed messages help multi-agent decisions and when raw context works better.
+- [Multi-token Prediction (NeurIPS 2026)](https://arxiv.org/abs/2611.31966) — Improving multi-token prediction with complementary supervision from full and masked contexts.
+- [DyPO (ICML 2025 Workshop)](https://openreview.net/pdf?id=OWDBiMKYdo) — Extending policy optimization to multi-turn reasoning with feedback from dynamic environments.
+- [Causal Reasoning (AAAI 2025)](https://ojs.aaai.org/index.php/AAAI/article/view/33669) — Optimizing reasoning prompts by estimating the causal effects of instruction features.
+- [RGIB (NeurIPS 2023)](https://arxiv.org/abs/2311.01196) — Learning robust graph representations when edge noise corrupts both topology and labels.
+- [CoPA (NeurIPS 2024)](https://arxiv.org/abs/2410.12474) — Adapting prototypes and images separately for cross-domain few-shot classification.
 
 </details>
 
@@ -76,14 +76,14 @@ Benchmarks and failure analysis inform **AlphaDiana's evaluation**, with a focus
 <details>
 <summary>More in this topic</summary>
 
-- [SATBench (EMNLP 2025)](https://aclanthology.org/2025.emnlp-main.1716/)
-- [VeriBench (ICML 2025 AI for Math Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC)
-- [CertJudge (ICML 2026 AI for Math Workshop)](https://openreview.net/pdf?id=xmHP3UhGQ8)
-- [G-effect (ICLR 2025)](https://arxiv.org/abs/2502.19301)
-- [NTTA (ICLR 2025)](https://arxiv.org/abs/2502.14604)
-- [EOE (ICML 2024)](https://arxiv.org/abs/2406.00806)
-- [Graph Reconstruction Attacks (ICML 2023)](https://arxiv.org/abs/2306.09104)
-- [Fairness Surrogates (TMLR 2024)](https://arxiv.org/abs/2310.11211)
+- [SATBench (EMNLP 2025)](https://aclanthology.org/2025.emnlp-main.1716/) — Evaluating logical reasoning with automatically generated SAT puzzles of controllable difficulty.
+- [VeriBench (ICML 2025 AI for Math Workshop)](https://scholar.google.com/citations?view_op=view_citation&user=GVXErr0AAAAJ&citation_for_view=GVXErr0AAAAJ:aqlVkmm33-oC) — Evaluating end-to-end code verification through Lean 4 programs, tests, specifications, and proofs.
+- [CertJudge (ICML 2026 AI for Math Workshop)](https://openreview.net/pdf?id=xmHP3UhGQ8) — Testing LLM judges of Lean 4 artifacts against falsifiable behavioral properties.
+- [G-effect (ICLR 2025)](https://arxiv.org/abs/2502.19301) — Using model gradients to diagnose the effects of LLM unlearning objectives.
+- [NTTA (ICLR 2025)](https://arxiv.org/abs/2502.14604) — Separating noise detection from classification for robust test-time adaptation of vision-language models.
+- [EOE (ICML 2024)](https://arxiv.org/abs/2406.00806) — Using LLM-generated outlier labels for zero-shot out-of-distribution detection.
+- [Graph Reconstruction Attacks (ICML 2023)](https://arxiv.org/abs/2306.09104) — Analyzing graph privacy leakage and developing attacks and defenses through Markov chain approximations.
+- [Fairness Surrogates (TMLR 2024)](https://arxiv.org/abs/2310.11211) — Reducing gaps between fairness definitions and surrogate objectives to improve fairness and stability.
 
 </details>
 
@@ -100,11 +100,11 @@ Applications in spatial reasoning, molecular optimization, and knowledge graphs 
 <details>
 <summary>More in this topic</summary>
 
-- [Deliberate Evolution (ICML 2026)](https://arxiv.org/abs/2606.04360)
-- [Physics Reasoner (COLING 2025)](https://aclanthology.org/2025.coling-main.747/)
-- [One-shot Subgraph Reasoning (ICLR 2024)](https://arxiv.org/abs/2403.10231)
-- [KGTuner (ACL 2022)](https://arxiv.org/abs/2205.02460)
-- [Federated RL for WiFi (VTC 2020-Fall)](https://ieeexplore.ieee.org/document/9348485/)
+- [Deliberate Evolution (ICML 2026)](https://arxiv.org/abs/2606.04360) — Improving symbolic regression through adaptive search, analytical tools, and reflective memory.
+- [Physics Reasoner (COLING 2025)](https://aclanthology.org/2025.coling-main.747/) — Combining formula retrieval with checklists to guide LLM reasoning on physics problems.
+- [One-shot Subgraph Reasoning (ICLR 2024)](https://arxiv.org/abs/2403.10231) — Scaling knowledge graph reasoning by extracting one query-specific subgraph before prediction.
+- [KGTuner (ACL 2022)](https://arxiv.org/abs/2205.02460) — Accelerating hyperparameter search by transferring promising configurations from small subgraphs to full graphs.
+- [Federated RL for WiFi (VTC 2020-Fall)](https://ieeexplore.ieee.org/document/9348485/) — Combining federated learning and reinforcement learning to improve WiFi throughput and user fairness.
 
 </details>
 
