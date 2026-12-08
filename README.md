@@ -99,7 +99,7 @@ Applications in spatial reasoning, molecules, and knowledge graphs connect the l
 <details>
 <summary>More in this topic · 4 papers</summary>
 
-- [Deliberate Evolution (ICML&nbsp;2026)](https://arxiv.org/abs/2606.04360)： Improving symbolic regression through adaptive search, analytical tools,&nbsp;and&nbsp;reflective&nbsp;memory.
+- [Deliberate Evolution (ICML&nbsp;2026)](https://arxiv.org/abs/2606.04360)&nbsp;[[code]](https://github.com/Xinyu-Pang/Deliberate-Evolution)： Improving symbolic regression through adaptive search, analytical tools,&nbsp;and&nbsp;reflective&nbsp;memory.
 - [Physics Reasoner (COLING&nbsp;2025)](https://aclanthology.org/2025.coling-main.747/)： Combining formula retrieval with checklists to guide LLM reasoning&nbsp;on&nbsp;physics&nbsp;problems.
 - [One-shot Subgraph Reasoning (ICLR&nbsp;2024)](https://arxiv.org/abs/2403.10231)： Scaling knowledge graph reasoning with one relevant&nbsp;subgraph&nbsp;per&nbsp;query.
 - [KGTuner (ACL&nbsp;2022)](https://arxiv.org/abs/2205.02460)： Accelerating hyperparameter search by transferring promising configurations from small subgraphs&nbsp;to&nbsp;full&nbsp;graphs.
